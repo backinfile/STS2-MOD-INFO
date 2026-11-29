@@ -11,7 +11,7 @@ window.MOD_CATALOG = {
       "enabled": true,
       "commit": "c28c7bdc3f7b155279c2240d76aacb838018f256",
       "upstreamUpdatedAt": "2026-11-25T02:59:56Z",
-      "syncedAt": "2026-11-25T08:48:56+00:00",
+      "syncedAt": "2026-11-29T07:13:04+00:00",
       "cards": [
         {
           "id": "KAREN_WHY",
@@ -4003,7 +4003,7 @@ window.MOD_CATALOG = {
           "KarenHairpinRelic"
         ]
       },
-      "adapterHash": "654de142534a7e446c9f0d6f87dfdcc962d727c358f9107e7d545dedeeee6500"
+      "adapterHash": "d976644f5c4b86e52694a58e3a8bc4b315b6149c72c0f7ca52b5532181ac67e7"
     },
     {
       "id": "junna",
@@ -4027,7 +4027,7 @@ window.MOD_CATALOG = {
       "enabled": true,
       "commit": "d8c1accf3273f8cc3dd71c88cc9b8283e633437b",
       "upstreamUpdatedAt": "2026-11-29T07:01:03Z",
-      "syncedAt": "2026-11-29T07:06:27+00:00",
+      "syncedAt": "2026-11-29T07:13:08+00:00",
       "adapterVersion": 2,
       "cards": [
         {
@@ -4101,11 +4101,6 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]全力接招[/gold]\n[gold]全力相搏[/gold]"
-            },
-            {
               "kind": "static",
               "key": "BLOCK"
             }
@@ -4116,13 +4111,18 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]全力接招[/gold]\n[gold]全力相搏[/gold]"
-            },
-            {
               "kind": "static",
               "key": "BLOCK"
+            }
+          ],
+          "knowledgeGroup": [
+            {
+              "id": "JUNNA_JK11",
+              "count": 1
+            },
+            {
+              "id": "JUNNA_JK11B",
+              "count": 1
             }
           ]
         },
@@ -4155,22 +4155,22 @@ window.MOD_CATALOG = {
             {
               "kind": "mod",
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
-            },
-            {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]全力相搏[/gold]\n[gold]全力接招[/gold]"
             }
           ],
           "upgradedTipRefs": [
             {
               "kind": "mod",
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
+            }
+          ],
+          "knowledgeGroup": [
+            {
+              "id": "JUNNA_JK11B",
+              "count": 1
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]全力相搏[/gold]\n[gold]全力接招[/gold]"
+              "id": "JUNNA_JK11",
+              "count": 1
             }
           ]
         },
@@ -4241,22 +4241,22 @@ window.MOD_CATALOG = {
             {
               "kind": "mod",
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
-            },
-            {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]埋头学习[/gold]\n[gold]心得[/gold]"
             }
           ],
           "upgradedTipRefs": [
             {
               "kind": "mod",
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
+            }
+          ],
+          "knowledgeGroup": [
+            {
+              "id": "JUNNA_A",
+              "count": 1
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]埋头学习[/gold]\n[gold]心得[/gold]"
+              "id": "JUNNA_B",
+              "count": 1
             }
           ]
         },
@@ -4295,11 +4295,6 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]心得[/gold]\n[gold]心得[/gold]\n[gold]埋头学习[/gold]"
-            },
-            {
               "kind": "static",
               "key": "ENERGY"
             }
@@ -4310,13 +4305,18 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]心得[/gold]\n[gold]心得[/gold]\n[gold]埋头学习[/gold]"
-            },
-            {
               "kind": "static",
               "key": "ENERGY"
+            }
+          ],
+          "knowledgeGroup": [
+            {
+              "id": "JUNNA_B",
+              "count": 2
+            },
+            {
+              "id": "JUNNA_A",
+              "count": 1
             }
           ]
         },
@@ -4389,11 +4389,6 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]掌舵[/gold]\n[gold]天候[/gold]\n[gold]星象[/gold]"
-            },
-            {
               "kind": "static",
               "key": "ENERGY"
             }
@@ -4404,13 +4399,22 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]掌舵[/gold]\n[gold]天候[/gold]\n[gold]星象[/gold]"
-            },
-            {
               "kind": "static",
               "key": "ENERGY"
+            }
+          ],
+          "knowledgeGroup": [
+            {
+              "id": "JUNNA_JK32",
+              "count": 1
+            },
+            {
+              "id": "JUNNA_JK32C",
+              "count": 1
+            },
+            {
+              "id": "JUNNA_JK32B",
+              "count": 1
             }
           ]
         },
@@ -4445,11 +4449,6 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]星象[/gold]\n[gold]掌舵[/gold]\n[gold]天候[/gold]"
-            },
-            {
               "kind": "mod",
               "key": "SHOUJOKAGEKIJUNNA-ARROW"
             },
@@ -4464,17 +4463,26 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]星象[/gold]\n[gold]掌舵[/gold]\n[gold]天候[/gold]"
-            },
-            {
               "kind": "mod",
               "key": "SHOUJOKAGEKIJUNNA-ARROW"
             },
             {
               "kind": "static",
               "key": "ENERGY"
+            }
+          ],
+          "knowledgeGroup": [
+            {
+              "id": "JUNNA_JK32B",
+              "count": 1
+            },
+            {
+              "id": "JUNNA_JK32",
+              "count": 1
+            },
+            {
+              "id": "JUNNA_JK32C",
+              "count": 1
             }
           ],
           "arrowTurns": 1,
@@ -4511,11 +4519,6 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]天候[/gold]\n[gold]掌舵[/gold]\n[gold]星象[/gold]"
-            },
-            {
               "kind": "static",
               "key": "ENERGY"
             },
@@ -4530,17 +4533,26 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]天候[/gold]\n[gold]掌舵[/gold]\n[gold]星象[/gold]"
-            },
-            {
               "kind": "static",
               "key": "ENERGY"
             },
             {
               "kind": "static",
               "key": "BLOCK"
+            }
+          ],
+          "knowledgeGroup": [
+            {
+              "id": "JUNNA_JK32C",
+              "count": 1
+            },
+            {
+              "id": "JUNNA_JK32",
+              "count": 1
+            },
+            {
+              "id": "JUNNA_JK32B",
+              "count": 1
             }
           ]
         },
@@ -4622,11 +4634,6 @@ window.MOD_CATALOG = {
             },
             {
               "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]挺身反抗[/gold]\n[gold]默然忍受[/gold]"
-            },
-            {
-              "kind": "text",
               "name": "知识背景",
               "description": "莎士比亚《哈姆雷特》第三幕第一场：拿起武器，反抗苦难之海。"
             }
@@ -4638,13 +4645,18 @@ window.MOD_CATALOG = {
             },
             {
               "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]挺身反抗[/gold]\n[gold]默然忍受[/gold]"
-            },
-            {
-              "kind": "text",
               "name": "知识背景",
               "description": "莎士比亚《哈姆雷特》第三幕第一场：拿起武器，反抗苦难之海。"
+            }
+          ],
+          "knowledgeGroup": [
+            {
+              "id": "JUNNA_JK49",
+              "count": 1
+            },
+            {
+              "id": "JUNNA_JK49B",
+              "count": 1
             }
           ]
         },
@@ -4680,11 +4692,6 @@ window.MOD_CATALOG = {
             },
             {
               "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]默然忍受[/gold]\n[gold]挺身反抗[/gold]"
-            },
-            {
-              "kind": "text",
               "name": "知识背景",
               "description": "莎士比亚《哈姆雷特》第三幕第一场：承受命运的投石与飞箭。"
             },
@@ -4700,17 +4707,22 @@ window.MOD_CATALOG = {
             },
             {
               "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]默然忍受[/gold]\n[gold]挺身反抗[/gold]"
-            },
-            {
-              "kind": "text",
               "name": "知识背景",
               "description": "莎士比亚《哈姆雷特》第三幕第一场：承受命运的投石与飞箭。"
             },
             {
               "kind": "static",
               "key": "BLOCK"
+            }
+          ],
+          "knowledgeGroup": [
+            {
+              "id": "JUNNA_JK49B",
+              "count": 1
+            },
+            {
+              "id": "JUNNA_JK49",
+              "count": 1
             }
           ]
         },
@@ -5289,11 +5301,6 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]舞台研究[/gold]\n[gold]观摩[/gold]"
-            },
-            {
               "kind": "static",
               "key": "BLOCK"
             }
@@ -5304,13 +5311,18 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]舞台研究[/gold]\n[gold]观摩[/gold]"
-            },
-            {
               "kind": "static",
               "key": "BLOCK"
+            }
+          ],
+          "knowledgeGroup": [
+            {
+              "id": "JUNNA_JH27",
+              "count": 1
+            },
+            {
+              "id": "JUNNA_JH27B",
+              "count": 1
             }
           ]
         },
@@ -5349,11 +5361,6 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]学无止境[/gold]\n[gold]新知[/gold]\n[gold]新知[/gold]"
-            },
-            {
               "kind": "static",
               "key": "ENERGY"
             }
@@ -5364,13 +5371,18 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]学无止境[/gold]\n[gold]新知[/gold]\n[gold]新知[/gold]"
-            },
-            {
               "kind": "static",
               "key": "ENERGY"
+            }
+          ],
+          "knowledgeGroup": [
+            {
+              "id": "JUNNA_JK82",
+              "count": 1
+            },
+            {
+              "id": "JUNNA_JK82B",
+              "count": 2
             }
           ],
           "upgradeGrowth": {
@@ -5412,22 +5424,22 @@ window.MOD_CATALOG = {
             {
               "kind": "mod",
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
-            },
-            {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]新知[/gold]\n[gold]新知[/gold]\n[gold]学无止境[/gold]"
             }
           ],
           "upgradedTipRefs": [
             {
               "kind": "mod",
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
+            }
+          ],
+          "knowledgeGroup": [
+            {
+              "id": "JUNNA_JK82B",
+              "count": 2
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]新知[/gold]\n[gold]新知[/gold]\n[gold]学无止境[/gold]"
+              "id": "JUNNA_JK82",
+              "count": 1
             }
           ]
         },
@@ -5830,11 +5842,6 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]相信我们[/gold]\n[gold]尽情大闹[/gold]"
-            },
-            {
               "kind": "mod",
               "key": "SHOUJOKAGEKIJUNNA-ARROW"
             }
@@ -5845,13 +5852,18 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]相信我们[/gold]\n[gold]尽情大闹[/gold]"
-            },
-            {
               "kind": "mod",
               "key": "SHOUJOKAGEKIJUNNA-ARROW"
+            }
+          ],
+          "knowledgeGroup": [
+            {
+              "id": "JUNNA_JK84",
+              "count": 1
+            },
+            {
+              "id": "JUNNA_JK84B",
+              "count": 1
             }
           ]
         },
@@ -5886,11 +5898,6 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]尽情大闹[/gold]\n[gold]相信我们[/gold]"
-            },
-            {
               "kind": "mod",
               "key": "SHOUJOKAGEKIJUNNA-ARROW"
             }
@@ -5901,13 +5908,18 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]尽情大闹[/gold]\n[gold]相信我们[/gold]"
-            },
-            {
               "kind": "mod",
               "key": "SHOUJOKAGEKIJUNNA-ARROW"
+            }
+          ],
+          "knowledgeGroup": [
+            {
+              "id": "JUNNA_JK84B",
+              "count": 1
+            },
+            {
+              "id": "JUNNA_JK84",
+              "count": 1
             }
           ]
         },
@@ -5978,22 +5990,22 @@ window.MOD_CATALOG = {
             {
               "kind": "mod",
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
-            },
-            {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]词锋[/gold]\n[gold]读书[/gold]"
             }
           ],
           "upgradedTipRefs": [
             {
               "kind": "mod",
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
+            }
+          ],
+          "knowledgeGroup": [
+            {
+              "id": "JUNNA_JK122",
+              "count": 1
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]词锋[/gold]\n[gold]读书[/gold]"
+              "id": "JUNNA_JK122B",
+              "count": 1
             }
           ]
         },
@@ -6032,11 +6044,6 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]读书[/gold]\n[gold]词锋[/gold]\n[gold]全部砍碎[/gold]\n[gold]慎言[/gold]\n[gold]耀眼的主角[/gold]"
-            },
-            {
               "kind": "mod",
               "key": "SHOUJO_CORE_SHINE"
             }
@@ -6047,13 +6054,30 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]读书[/gold]\n[gold]词锋[/gold]\n[gold]全部砍碎[/gold]\n[gold]慎言[/gold]\n[gold]耀眼的主角[/gold]"
-            },
-            {
               "kind": "mod",
               "key": "SHOUJO_CORE_SHINE"
+            }
+          ],
+          "knowledgeGroup": [
+            {
+              "id": "JUNNA_JK122B",
+              "count": 1
+            },
+            {
+              "id": "JUNNA_JK122",
+              "count": 1
+            },
+            {
+              "id": "JUNNA_JK275",
+              "count": 1
+            },
+            {
+              "id": "JUNNA_JK274",
+              "count": 1
+            },
+            {
+              "id": "JUNNA_JK314",
+              "count": 1
             }
           ]
         },
@@ -6182,11 +6206,6 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]星坠[/gold]\n[gold]星坠[/gold]\n[gold]星坠[/gold]"
-            },
-            {
               "kind": "mod",
               "key": "SHOUJOKAGEKIJUNNA-ARROW"
             },
@@ -6201,17 +6220,18 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]星坠[/gold]\n[gold]星坠[/gold]\n[gold]星坠[/gold]"
-            },
-            {
               "kind": "mod",
               "key": "SHOUJOKAGEKIJUNNA-ARROW"
             },
             {
               "kind": "mod",
               "key": "SHOUJO_CORE_SHINE"
+            }
+          ],
+          "knowledgeGroup": [
+            {
+              "id": "JUNNA_JK133",
+              "count": 3
             }
           ],
           "arrowTurns": 1,
@@ -6248,11 +6268,6 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]手札[/gold]\n[gold]手札[/gold]"
-            },
-            {
               "kind": "static",
               "key": "ENERGY"
             },
@@ -6267,17 +6282,18 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]手札[/gold]\n[gold]手札[/gold]"
-            },
-            {
               "kind": "static",
               "key": "ENERGY"
             },
             {
               "kind": "mod",
               "key": "SHOUJO_CORE_SHINE"
+            }
+          ],
+          "knowledgeGroup": [
+            {
+              "id": "JUNNA_JK137",
+              "count": 2
             }
           ]
         },
@@ -6314,22 +6330,22 @@ window.MOD_CATALOG = {
             {
               "kind": "mod",
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
-            },
-            {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]观摩[/gold]\n[gold]舞台研究[/gold]"
             }
           ],
           "upgradedTipRefs": [
             {
               "kind": "mod",
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
+            }
+          ],
+          "knowledgeGroup": [
+            {
+              "id": "JUNNA_JH27B",
+              "count": 1
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]观摩[/gold]\n[gold]舞台研究[/gold]"
+              "id": "JUNNA_JH27",
+              "count": 1
             }
           ]
         },
@@ -6743,11 +6759,6 @@ window.MOD_CATALOG = {
             },
             {
               "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]文字，文字，文字[/gold]\n[gold]读些什么[/gold]"
-            },
-            {
-              "kind": "text",
               "name": "知识背景",
               "description": "《哈姆雷特》第二幕第二场，波洛涅斯问哈姆雷特读些什么，得到“文字，文字，文字”的回答。"
             }
@@ -6759,13 +6770,18 @@ window.MOD_CATALOG = {
             },
             {
               "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]文字，文字，文字[/gold]\n[gold]读些什么[/gold]"
-            },
-            {
-              "kind": "text",
               "name": "知识背景",
               "description": "《哈姆雷特》第二幕第二场，波洛涅斯问哈姆雷特读些什么，得到“文字，文字，文字”的回答。"
+            }
+          ],
+          "knowledgeGroup": [
+            {
+              "id": "JUNNA_JK206",
+              "count": 1
+            },
+            {
+              "id": "JUNNA_JK206B",
+              "count": 1
             }
           ]
         },
@@ -6805,11 +6821,6 @@ window.MOD_CATALOG = {
             },
             {
               "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]读些什么[/gold]\n[gold]文字，文字，文字[/gold]"
-            },
-            {
-              "kind": "text",
               "name": "知识背景",
               "description": "《哈姆雷特》第二幕第二场，波洛涅斯问哈姆雷特读些什么，得到“文字，文字，文字”的回答。"
             }
@@ -6821,13 +6832,18 @@ window.MOD_CATALOG = {
             },
             {
               "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]读些什么[/gold]\n[gold]文字，文字，文字[/gold]"
-            },
-            {
-              "kind": "text",
               "name": "知识背景",
               "description": "《哈姆雷特》第二幕第二场，波洛涅斯问哈姆雷特读些什么，得到“文字，文字，文字”的回答。"
+            }
+          ],
+          "knowledgeGroup": [
+            {
+              "id": "JUNNA_JK206B",
+              "count": 1
+            },
+            {
+              "id": "JUNNA_JK206",
+              "count": 1
             }
           ]
         },
@@ -6863,11 +6879,6 @@ window.MOD_CATALOG = {
             },
             {
               "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]理想的国语教科书[/gold]\n[gold]品读[/gold]\n[gold]品读[/gold]"
-            },
-            {
-              "kind": "text",
               "name": "知识背景",
               "description": "《理想の国語教科書》是齐藤孝编著的名文选读集，收录莎士比亚、歌德等作家的作品。纯那从小学阅读此书，开始感受到语言的力量。"
             }
@@ -6879,13 +6890,18 @@ window.MOD_CATALOG = {
             },
             {
               "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]理想的国语教科书[/gold]\n[gold]品读[/gold]\n[gold]品读[/gold]"
-            },
-            {
-              "kind": "text",
               "name": "知识背景",
               "description": "《理想の国語教科書》是齐藤孝编著的名文选读集，收录莎士比亚、歌德等作家的作品。纯那从小学阅读此书，开始感受到语言的力量。"
+            }
+          ],
+          "knowledgeGroup": [
+            {
+              "id": "JUNNA_JK235",
+              "count": 1
+            },
+            {
+              "id": "JUNNA_JK235B",
+              "count": 2
             }
           ]
         },
@@ -6920,11 +6936,6 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]品读[/gold]\n[gold]品读[/gold]\n[gold]理想的国语教科书[/gold]"
-            },
-            {
               "kind": "static",
               "key": "BLOCK"
             }
@@ -6935,13 +6946,18 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]品读[/gold]\n[gold]品读[/gold]\n[gold]理想的国语教科书[/gold]"
-            },
-            {
               "kind": "static",
               "key": "BLOCK"
+            }
+          ],
+          "knowledgeGroup": [
+            {
+              "id": "JUNNA_JK235B",
+              "count": 2
+            },
+            {
+              "id": "JUNNA_JK235",
+              "count": 1
             }
           ]
         },
@@ -7073,11 +7089,6 @@ window.MOD_CATALOG = {
             },
             {
               "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]失势[/gold]\n[gold]一无所有[/gold]"
-            },
-            {
-              "kind": "text",
               "name": "知识背景",
               "description": "莎士比亚悲剧《李尔王》中，交出国土的老王逐渐失去权势与庇护，流落荒野。"
             },
@@ -7093,17 +7104,22 @@ window.MOD_CATALOG = {
             },
             {
               "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]失势[/gold]\n[gold]一无所有[/gold]"
-            },
-            {
-              "kind": "text",
               "name": "知识背景",
               "description": "莎士比亚悲剧《李尔王》中，交出国土的老王逐渐失去权势与庇护，流落荒野。"
             },
             {
               "kind": "power",
               "key": "WEAK_POWER"
+            }
+          ],
+          "knowledgeGroup": [
+            {
+              "id": "JUNNA_JK272",
+              "count": 1
+            },
+            {
+              "id": "JUNNA_JK272B",
+              "count": 1
             }
           ]
         },
@@ -7143,11 +7159,6 @@ window.MOD_CATALOG = {
             },
             {
               "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]一无所有[/gold]\n[gold]失势[/gold]"
-            },
-            {
-              "kind": "text",
               "name": "知识背景",
               "description": "《李尔王》第三幕第四场，从风雨中衣衫褴褛的处境思考人失去衣物与庇护后的脆弱。"
             },
@@ -7163,17 +7174,22 @@ window.MOD_CATALOG = {
             },
             {
               "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]一无所有[/gold]\n[gold]失势[/gold]"
-            },
-            {
-              "kind": "text",
               "name": "知识背景",
               "description": "《李尔王》第三幕第四场，从风雨中衣衫褴褛的处境思考人失去衣物与庇护后的脆弱。"
             },
             {
               "kind": "power",
               "key": "VULNERABLE_POWER"
+            }
+          ],
+          "knowledgeGroup": [
+            {
+              "id": "JUNNA_JK272B",
+              "count": 1
+            },
+            {
+              "id": "JUNNA_JK272",
+              "count": 1
             }
           ]
         },
@@ -7208,11 +7224,6 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]慎言[/gold]\n[gold]读书[/gold]"
-            },
-            {
               "kind": "static",
               "key": "BLOCK"
             }
@@ -7223,13 +7234,18 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]慎言[/gold]\n[gold]读书[/gold]"
-            },
-            {
               "kind": "static",
               "key": "BLOCK"
+            }
+          ],
+          "knowledgeGroup": [
+            {
+              "id": "JUNNA_JK274",
+              "count": 1
+            },
+            {
+              "id": "JUNNA_JK122B",
+              "count": 1
             }
           ]
         },
@@ -7262,22 +7278,22 @@ window.MOD_CATALOG = {
             {
               "kind": "mod",
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
-            },
-            {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]全部砍碎[/gold]\n[gold]读书[/gold]\n[gold]读书[/gold]"
             }
           ],
           "upgradedTipRefs": [
             {
               "kind": "mod",
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
+            }
+          ],
+          "knowledgeGroup": [
+            {
+              "id": "JUNNA_JK275",
+              "count": 1
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]全部砍碎[/gold]\n[gold]读书[/gold]\n[gold]读书[/gold]"
+              "id": "JUNNA_JK122B",
+              "count": 2
             }
           ]
         },
@@ -7310,22 +7326,22 @@ window.MOD_CATALOG = {
             {
               "kind": "mod",
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
-            },
-            {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]耀眼的主角[/gold]\n[gold]读书[/gold]\n[gold]读书[/gold]\n[gold]读书[/gold]"
             }
           ],
           "upgradedTipRefs": [
             {
               "kind": "mod",
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
+            }
+          ],
+          "knowledgeGroup": [
+            {
+              "id": "JUNNA_JK314",
+              "count": 1
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]耀眼的主角[/gold]\n[gold]读书[/gold]\n[gold]读书[/gold]\n[gold]读书[/gold]"
+              "id": "JUNNA_JK122B",
+              "count": 3
             }
           ]
         },
@@ -7986,11 +8002,6 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]火花四溅[/gold]\n[gold]火花四溅[/gold]"
-            },
-            {
               "kind": "static",
               "key": "BLOCK"
             }
@@ -8001,13 +8012,14 @@ window.MOD_CATALOG = {
               "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
             },
             {
-              "kind": "text",
-              "name": "关联牌",
-              "description": "[gold]火花四溅[/gold]\n[gold]火花四溅[/gold]"
-            },
-            {
               "kind": "static",
               "key": "BLOCK"
+            }
+          ],
+          "knowledgeGroup": [
+            {
+              "id": "JUNNA_U_CARD_044",
+              "count": 2
             }
           ]
         },
@@ -8773,7 +8785,7 @@ window.MOD_CATALOG = {
           "JunnaGreenGem"
         ]
       },
-      "adapterHash": "654de142534a7e446c9f0d6f87dfdcc962d727c358f9107e7d545dedeeee6500"
+      "adapterHash": "d976644f5c4b86e52694a58e3a8bc4b315b6149c72c0f7ca52b5532181ac67e7"
     }
   ]
 };
