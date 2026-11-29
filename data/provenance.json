@@ -661,9 +661,9 @@
       "sha256": "13438244cc5c43eb2f76eb30d5c4809854e0b3eebb0b2afcd396c79838749b63"
     },
     "ShoujoKagekiJunna/localization/zhs/cards.json": {
-      "bytes": 18761,
-      "gitBlob": "e4455d219adfb68816a9b4af3a85e8fa27bce4ed",
-      "sha256": "6944293262dd7f2b5d6f35da03bb3c97f8c8cba92a11e518a0bef75ba3457155"
+      "bytes": 18769,
+      "gitBlob": "81c7fcc93474f5df13947f4fd04135f1809cb5b9",
+      "sha256": "64a52535d8d7c9d58e7275b8f40846b93e72fefd91dda9a3df69052d61e5964a"
     },
     "ShoujoKagekiJunna/localization/zhs/characters.json": {
       "bytes": 646,
@@ -686,9 +686,9 @@
       "sha256": "bb39166f7fa40c285bc0d77dbbd297b0a65d7b0e167929b3b324cf29b583aade"
     },
     "ShoujoKagekiJunna/localization/zhs/powers.json": {
-      "bytes": 7828,
-      "gitBlob": "297077d6bb6a7eafb9a9c33d5b7bd85f73b64669",
-      "sha256": "a7d5688a643258d1c380ab75a2ed02288e089348190d22f4ca85c98ee1e92180"
+      "bytes": 7851,
+      "gitBlob": "a08d18ce799d7077f47c9811cb45efb17156c846",
+      "sha256": "525c8120e56583c071e167fadf41ac8e3f1d1f479ffba19b3d28197047aeb2e5"
     },
     "ShoujoKagekiJunna/localization/zhs/relics.json": {
       "bytes": 608,
@@ -701,14 +701,14 @@
       "sha256": "cbf9fc7bf828f3a2175bb467a6ae5880138d7f3bea89785c6b0562850dcd2804"
     },
     "data/card-pool.json": {
-      "bytes": 107109,
-      "gitBlob": "b5321bf2549a580491213b511f429466de24f8f0",
-      "sha256": "baa7179d434d9dbe261ed9ef7f9baa3471add9a0a67fcf467b8389032e93523a"
+      "bytes": 107195,
+      "gitBlob": "bcf7e086dceed5ac4ee334040a398772603195b9",
+      "sha256": "6f3a345a285f8f0f357a3cc846f184f72cb559ecb0b22748a06329a0cb36f65e"
     },
     "data/card-rules.json": {
-      "bytes": 16333,
-      "gitBlob": "dd019f9c7124406d1205fbe1fafabaf7ce361779",
-      "sha256": "9ac8e51e3882f9ff4e77c642a302dd2ebf749203ba5f53e078cf299ce62172bf"
+      "bytes": 16382,
+      "gitBlob": "9601f28ec0c6484127e8d64c323b9224d2a40776",
+      "sha256": "f300b8b522653a03251772ef58827a77acaceaaa49702fd13bf7e9347b19dd0e"
     },
     "src/Combat/Knowledge/KnowledgeCombat.cs": {
       "bytes": 11684,
@@ -726,9 +726,9 @@
       "sha256": "ff4dc06ca1fa8604e4b1a545850c2b6aff88fccfbf04f048636ddbd35ecaf752"
     },
     "src/Models/CardRules.Generated.cs": {
-      "bytes": 22793,
-      "gitBlob": "c5695a8d2d86fa73e1655dfacbcc2abc329b1080",
-      "sha256": "7c72da169aada37f4da652ab67a6f1cc52487eee7f77ed275c7885f41a2d8d37"
+      "bytes": 22908,
+      "gitBlob": "ce53bc73932fcfeaacb53d332ed3cb92d9747fc4",
+      "sha256": "59d01d85f978f5f3f877c8f97b4ac0528f531b7f8cf64614f74153d4f87dea47"
     },
     "src/Models/CardRules.cs": {
       "bytes": 1390,
@@ -1126,9 +1126,9 @@
       "sha256": "ff22b3e00abbbb5c58f35d01367709d6dd6937bf35399cfdb3b339695e63f50b"
     },
     "src/Models/Cards/JunnaCardU_CARD_013.cs": {
-      "bytes": 547,
-      "gitBlob": "29f9ffd590e50c9803ed1c82598799d8d0bb6fe5",
-      "sha256": "23c3e180985c5b59995356409e1cc80b3427598861a3b4c40bb2e3936c661e94"
+      "bytes": 520,
+      "gitBlob": "35a3579e87bb2c36d5553c7287836b2906dee730",
+      "sha256": "1b03ed4028b260516eacbcbb0e4f66784368a1aa1a0065d70fcd1acf79977710"
     },
     "src/Models/Cards/JunnaCardU_CARD_016.cs": {
       "bytes": 424,
@@ -1291,9 +1291,9 @@
       "sha256": "a7adbf2d588af9952707d72dbb3874aefc73c35526dc50e2e42b18cb7a8924a4"
     },
     "src/Models/JunnaCagedPower.cs": {
-      "bytes": 1578,
-      "gitBlob": "5f69c2db6509ac675f8bbe53a62c09d066e0a19c",
-      "sha256": "8970912bfb69240b7596aac00c93a5d66404c689f7f6083857c56c215774ad83"
+      "bytes": 1582,
+      "gitBlob": "f11eff313bab176babb742a91b5f97c65b3200b9",
+      "sha256": "6123f80cab134b99b396d069dc16c73510f1c25a2368bf91db00e31a720bbfb2"
     },
     "src/Models/JunnaDistantStarsPowers.cs": {
       "bytes": 1052,

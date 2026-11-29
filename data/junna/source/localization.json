@@ -165,7 +165,7 @@
     "JUNNA_U_CARD_012.title": "追逐着你",
     "JUNNA_U_CARD_012.description": "造成{Damage:diff()}点伤害。\n无论何处，当你打出[gold]飞矢[/gold]时打出此牌。",
     "JUNNA_U_CARD_013.title": "牢笼",
-    "JUNNA_U_CARD_013.description": "在本回合中，作为[gold]飞矢[/gold]目标的敌人对你造成的攻击伤害降低{N0:diff()}%。",
+    "JUNNA_U_CARD_013.description": "作为[gold]飞矢[/gold]目标的敌人对你造成的攻击伤害降低{N0:diff()}%，持续{N1:diff()}回合。",
     "JUNNA_U_CARD_016.title": "呼喊与回应",
     "JUNNA_U_CARD_016.description": "打出[gold]知识[/gold]牌后，抽{N0:diff()}张牌。\n（每次在[gold]知识[/gold]、[gold]飞矢[/gold]、[gold]闪耀[/gold]中轮换）",
     "JUNNA_U_CARD_017.title": "猛烈",
@@ -355,8 +355,8 @@
     "JUNNA_U_CARD_010_POWER.description": "回合开始时，从[gold]抽牌堆[/gold]选择[blue]1[/blue]张当前类别的牌放入[gold]手牌[/gold]。\n每回合依次切换为[gold]知识[/gold]牌、[gold]飞矢[/gold]牌、[gold]闪耀[/gold]牌。",
     "JUNNA_U_CARD_010_POWER.smartDescription": "下回合开始时，从[gold]抽牌堆[/gold]选择[blue]{Amount}[/blue]张[gold]{Category}[/gold]牌放入[gold]手牌[/gold]。\n每回合依次切换为[gold]知识[/gold]牌、[gold]飞矢[/gold]牌、[gold]闪耀[/gold]牌。",
     "JUNNA_CAGED_POWER.title": "牢笼",
-    "JUNNA_CAGED_POWER.description": "在本回合中，作为[gold]飞矢[/gold]目标的敌人对你造成的攻击伤害降低50%。",
-    "JUNNA_CAGED_POWER.smartDescription": "在本回合中，作为[gold]飞矢[/gold]目标的敌人对你造成的攻击伤害降低50%。",
+    "JUNNA_CAGED_POWER.description": "[blue]1[/blue]回合内，作为[gold]飞矢[/gold]目标的敌人对你造成的攻击伤害降低50%。",
+    "JUNNA_CAGED_POWER.smartDescription": "[blue]{Amount}[/blue]回合内，作为[gold]飞矢[/gold]目标的敌人对你造成的攻击伤害降低50%。",
     "JUNNA_U_CARD_016_POWER.title": "呼喊与回应",
     "JUNNA_U_CARD_016_POWER.description": "打出[gold]知识[/gold]牌后，抽[blue]1[/blue]张牌。\n每次在[gold]知识[/gold]、[gold]飞矢[/gold]、[gold]闪耀[/gold]中轮换。",
     "JUNNA_U_CARD_016_POWER.smartDescription": "打出[gold]{Category}[/gold]牌后，抽[blue]{Amount}[/blue]张牌。",
@@ -2990,10 +2990,15 @@
             "name": "N0",
             "base": 50,
             "upgraded": 50
+          },
+          {
+            "name": "N1",
+            "base": 1,
+            "upgraded": 1
           }
         ],
-        "text": "在本回合中，作为飞矢目标的敌人对你造成的攻击伤害降低50%。",
-        "upgradedText": "在本回合中，作为飞矢目标的敌人对你造成的攻击伤害降低50%。"
+        "text": "作为飞矢目标的敌人对你造成的攻击伤害降低50%，持续1回合。",
+        "upgradedText": "作为飞矢目标的敌人对你造成的攻击伤害降低50%，持续1回合。"
       },
       {
         "id": "U_CARD_016",
@@ -5201,6 +5206,9 @@
         ]
       },
       "U_CARD_013": {
+        "fields": {
+          "Turns": "N1"
+        },
         "tips": [
           "Arrow"
         ],
