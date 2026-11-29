@@ -16,6 +16,7 @@ def validate():
     assert json.loads(data_in_js) == catalog, "JSON and browser snapshots differ"
     provenance = json.loads((ROOT / "data/provenance.json").read_text(encoding="utf-8"))
     for mod in catalog["mods"]:
+        card_ids = {card['id'] for card in mod['cards']}
         for category in ["cards", "relics", "potions"]:
             for item in mod[category]:
                 assert item["sourcePath"] in provenance[mod["id"]], "Missing source provenance"
@@ -24,11 +25,16 @@ def validate():
                     assert isinstance(item["cost"], int) or item["cost"] == "X", item["id"]
                     assert "{" not in item["description"], item["id"]
                     assert 'maxUpgradeLevel' in item, 'Missing upgrade limit: ' + item['id']
+                    if 'knowledgeGroup' in item:
+                        members = item['knowledgeGroup']
+                        ids = {member['id'] for member in members}
+                        assert item['id'] in ids and ids <= card_ids and len(ids) == len(members), 'Invalid knowledge group: ' + item['id']
+                        assert all(type(member['count']) is int and member['count'] > 0 for member in members), 'Invalid knowledge group count: ' + item['id']
                 for ref in [*item.get('tipRefs', []), *item.get('upgradedTipRefs', [])]:
                     if ref['kind'] == 'mod':
                         assert ref['key'] + '.description' in mod['keywords'], 'Missing Mod tip: ' + ref['key']
                     if ref['kind'] == 'card':
-                        assert any(card['id'] == ref['id'] for card in mod['cards']), 'Missing related card: ' + ref['id']
+                        assert ref['id'] in card_ids, 'Missing related card: ' + ref['id']
         for path, record in provenance[mod["id"]].items():
             if not path.lower().endswith((".png", ".jpg", ".webp", ".svg")):
                 continue

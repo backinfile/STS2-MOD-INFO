@@ -18,10 +18,11 @@
   const defaults = () => ({mod:catalog.mods[0].id,category:'cards',query:'',pool:[],type:[],rarity:'all',cost:[],extra:false,upgraded:false,sort:'default'});
   const views = new Map();
   const searchCache = new Map();
-  let state = defaults(), displayedArtifacts = [], inspectedArtifact, inspectedCard, lastFocus;
+  let state = defaults(), displayedArtifacts = [], inspectedArtifact, inspectedCard, knowledgeView, lastFocus;
   let hoverTimer, hideTimer, hoveredButton, renderFrame;
   const mod = () => catalog.mods.find(entry => entry.id === state.mod);
   const ui = () => window.GAME_UI.mods?.[state.mod] || {};
+  const knowledgeLabel = key => ui().gameplay?.[`JUNNA.KNOWLEDGE_${key}`];
   const energy = item => state.upgraded && cards.canUpgrade(item) && item.upgradedCost != null ? item.upgradedCost : item.cost;
   const sourceUrl = path => `https://github.com/${mod().repository}/blob/${mod().commit}/${path.split('/').map(encodeURIComponent).join('/')}`;
   const date = value => new Intl.DateTimeFormat('zh-CN',{year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',timeZone:'Asia/Shanghai',hour12:false}).format(new Date(value));
@@ -62,15 +63,17 @@
     const name = dictionary?.[key+'.title'], description = dictionary?.[key+'.description'];
     return name && description ? {name,description} : null;
   }
-  function tipsFor(item,upgraded = state.upgraded) {
+  function tipsFor(item,upgraded = state.upgraded,includeKnowledgeMembers = true) {
     upgraded = upgraded && cards.canUpgrade(item); const tips = [];
     for (const keyword of (upgraded ? item.upgradedKeywords : item.keywords) || []) {
       const tip = lookup(window.GAME_UI.localization.card_keywords,keyword.replace(/([a-z])([A-Z])/g,'$1_$2').toUpperCase()); if (tip) tips.push(tip);
     }
+    let knowledgeTip;
     for (const ref of (upgraded && item.upgradedTipRefs ? item.upgradedTipRefs : item.tipRefs) || []) {
       if(ref.ifKeyword&&!((upgraded?item.upgradedKeywords:item.keywords)||[]).includes(ref.ifKeyword))continue;
       let tip;
       if (ref.kind === 'mod') tip = lookup(mod().keywords,ref.key);
+      if (tip && ['SHOUJOKAGEKIJUNNA-KNOWLEDGE','SHOUJOKAGEKIJUNNA-CHAIN_KNOWLEDGE'].includes(ref.key)) knowledgeTip = tip;
       if (ref.kind === 'static') tip = lookup(window.GAME_UI.localization.static_hover_tips,ref.key);
       if (ref.kind === 'keyword') tip = lookup(window.GAME_UI.localization.card_keywords,ref.key);
       if (ref.kind === 'power') tip = lookup(mod().powers,ref.key) || lookup(window.GAME_UI.localization.powers,ref.key);
@@ -78,6 +81,11 @@
       if (ref.kind === 'card') { const target = mod().cards.find(card => card.id === ref.id); if (target) tip = {name:target.name,card:ref.description ? {...target,description:ref.description} : target,upgraded:ref.upgraded === 'match' ? upgraded : ref.upgraded}; }
       if (ref.kind === 'potion') tip = mod().potions.find(potion => potion.id === ref.id) || lookup(window.GAME_UI.localization.potions,ref.id);
       if (tip) tips.push(tip);
+    }
+    if (includeKnowledgeMembers && item.knowledgeGroup) {
+      const relation = knowledgeMembers(item).map(card => `[gold]${card.name}[/gold]`).join('\n');
+      if (knowledgeTip) knowledgeTip.description += `\n${knowledgeLabel('GROUP_LABEL')}\n${relation}`;
+      else tips.push({name:knowledgeLabel('GROUP'),description:relation});
     }
     return tips.filter((tip,index) => tips.findIndex(other => other.name === tip.name && Boolean(other.upgraded) === Boolean(tip.upgraded)) === index);
   }
@@ -100,14 +108,33 @@
     const category = button.dataset.itemCategory || state.category, item = mod()[category]?.find(entry => entry.id === button.dataset.item);
     if (!item) return;
     hideTips();
-    const tips = category === 'cards' ? tipsFor(item,state.category === 'characters' ? false : state.upgraded) : [{name:item.name,description:item.description},...tipsFor(item,false)];
+    let tips = category === 'cards' ? tipsFor(item,state.category === 'characters' ? false : state.upgraded) : [{name:item.name,description:item.description},...tipsFor(item,false)];
+    if (state.category === 'cards' && item.knowledgeGroup) tips = tips.filter(tip=>!tip.card);
     if (!tips.length) return;
     const display = () => { hoveredButton = button; const panel = $('#hover-tips'); panel.innerHTML = tips.map(tipHTML).join(''); panel.hidden = false; button.setAttribute('aria-describedby','hover-tips'); placeTips(); cards.fit(panel); };
     if (keyboard) hoverTimer=setTimeout(display,0); else hoverTimer = setTimeout(display,160);
   }
   function cardEntry(item) {
     const upgraded = state.upgraded && cards.canUpgrade(item);
-    return `<article class="card-entry"><button class="card-button" data-item="${escape(item.id)}" aria-label="${escape(item.name)}${upgraded?'+':''}">${cards.html(item,upgraded,ui())}</button></article>`;
+    const members = knowledgeMembers(item);
+    const face = members.length > 1 ? knowledgeStack(members,members.indexOf(item),state.upgraded) : cards.html(item,upgraded,ui());
+    return `<article class="card-entry"><button class="card-button" data-item="${escape(item.id)}" aria-label="${escape(item.name)}${upgraded?'+':''}">${face}</button></article>`;
+  }
+  function knowledgeMembers(item) {
+    if (!item.knowledgeGroup) return [];
+    return item.knowledgeGroup.flatMap(({id,count}) => Array(count).fill(mod().cards.find(card => card.id === id)));
+  }
+  function knowledgeFace(card,upgraded,level) {
+    return cards.html(upgraded ? cards.atLevel(card,level) : card,upgraded,ui(),level);
+  }
+  function knowledgeStack(members,index,upgraded,level=1) {
+    const companions = [...members.slice(index+1),...members.slice(0,index)];
+    const step = Math.min(6,18/companions.length);
+    const backs = companions.map((card,i) => {
+      const depth = i+1;
+      return `<div class="knowledge-stack-back" style="--shift:${step*depth}%;--scale:${1-Math.min(.12,.03*depth)}">${cards.html(card,upgraded,ui())}</div>`;
+    }).reverse().join('');
+    return `<div class="knowledge-stack"><div class="knowledge-stack-backs" aria-hidden="true">${backs}</div>${knowledgeFace(members[index],upgraded,level)}</div>`;
   }
   function artifactEntry(item) {
     const outline = ui().artifactUi?.[state.category]?.[item.id]?.outline;
@@ -213,10 +240,67 @@
     dialog.dataset.kind=kind; $('#dialog-content').innerHTML=content;
     if(!dialog.open)dialog.showModal(); dialog.scrollTop=0; cards.fit(dialog);
   }
+  function showKnowledgeGroup(item,members) {
+    knowledgeView = {members,index:members.indexOf(item),stacked:false,upgraded:state.category==='cards' && state.upgraded,levels:new Map()};
+    const title = escape(knowledgeLabel('GROUP'));
+    const upgradeLabel = escape(window.GAME_UI.localization.card_library?.VIEW_UPGRADES || '升级');
+    openDialog(`<div class="knowledge-inspection">
+      <h2 id="dialog-title">${title} · ${escape(item.name)}</h2>
+      <div class="knowledge-controls">
+        <label class="check-control"><input id="knowledge-upgrade" type="checkbox" ${knowledgeView.upgraded?'checked':''}>${upgradeLabel}</label>
+        <label id="knowledge-level-control" class="comparison-label" hidden>升级次数 <input id="knowledge-level" type="number" min="1" max="999" value="1"></label>
+        <button type="button" id="knowledge-layout" aria-controls="knowledge-gallery"></button>
+      </div>
+      <div class="knowledge-content">
+        <div>
+          <div id="knowledge-gallery" class="knowledge-gallery"></div>
+          <div id="knowledge-navigation" class="knowledge-navigation" hidden>
+            <button type="button" data-knowledge-step="-1" aria-label="上一张牌">‹</button>
+            <output id="knowledge-position"></output>
+            <button type="button" data-knowledge-step="1" aria-label="下一张牌">›</button>
+          </div>
+        </div>
+        <div id="knowledge-tips" class="detail-tips"></div>
+      </div>
+      <a id="knowledge-source" class="item-source" target="_blank" rel="noopener noreferrer">来源 ↗</a>
+    </div>`,'knowledge');
+    renderKnowledgeGroup();
+  }
+  function renderKnowledgeGroup() {
+    const {members,index,stacked,upgraded,levels} = knowledgeView;
+    const gallery = $('#knowledge-gallery');
+    gallery.classList.toggle('is-stacked',stacked);
+    gallery.innerHTML = stacked ? knowledgeStack(members,index,upgraded,levels.get(index)) : members.map((card,i) => {
+      const copy = members.filter(member=>member.id===card.id).length > 1;
+      const level = levels.get(i) || 1;
+      const suffix = upgraded && cards.canUpgrade(card) ? `+${level>1?level:''}` : '';
+      const name = `${card.name}${suffix}${copy?` (${i+1}/${members.length})`:''}`;
+      return `<button type="button" data-knowledge-index="${i}" aria-label="${escape(name)}">${knowledgeFace(card,upgraded,level)}</button>`;
+    }).join('');
+    $('#knowledge-layout').textContent = knowledgeLabel(stacked?'SPREAD_LAYOUT':'STACK_LAYOUT');
+    $('#knowledge-navigation').hidden = !stacked;
+    updateKnowledgeSelection();
+  }
+  function updateKnowledgeSelection() {
+    const {members,index,upgraded,levels} = knowledgeView;
+    const selected = members[index];
+    for (const button of $$('#knowledge-gallery [data-knowledge-index]')) {
+      button.setAttribute('aria-pressed',String(Number(button.dataset.knowledgeIndex)===index));
+    }
+    $('#knowledge-position').textContent = `${selected.name} ${index+1} / ${members.length}`;
+    $('#knowledge-level-control').hidden = !upgraded || selected.maxUpgradeLevel !== null;
+    if (document.activeElement !== $('#knowledge-level')) $('#knowledge-level').value = levels.get(index) || 1;
+    $('#knowledge-source').href = sourceUrl(selected.sourcePath);
+    const tips = tipsFor(selected,upgraded,false).filter(tip=>!tip.card);
+    $('#knowledge-tips').innerHTML = tips.map(tipHTML).join('');
+    cards.fit();
+  }
   function showItem(id,category=state.category) {
     const item=mod()[category]?.find(entry=>entry.id===id); if(!item)return;
     const source=`<a class="item-source" href="${sourceUrl(item.sourcePath)}" target="_blank" rel="noopener noreferrer">来源 ↗</a>`;
     if(category==='cards') {
+      const members = knowledgeMembers(item);
+      if (members.length > 1) { showKnowledgeGroup(item,members); return; }
       inspectedCard=item; const upgrade=cards.canUpgrade(item);
       const tips=[...tipsFor(item,false),...(upgrade?tipsFor(item,true):[])].filter((tip,index,all)=>all.findIndex(other=>other.name===tip.name&&Boolean(other.upgraded)===Boolean(tip.upgraded))===index);
       openDialog(`<h2 id="dialog-title" class="sr-only">${escape(item.name)}</h2><div class="card-comparison ${upgrade?'':'single-card'}"><div class="comparison-card"><span class="comparison-label">基础</span>${cards.html(item,false,ui())}</div>${upgrade?`<div class="comparison-card upgraded-comparison"><label class="comparison-label">升级${item.maxUpgradeLevel===null?` <input id="detail-upgrade-level" type="number" min="1" max="999" value="1" aria-label="升级次数">`:''}</label><div id="upgraded-card">${cards.html(item,true,ui())}</div></div>`:''}<div class="detail-tips">${tips.map(tipHTML).join('')}</div></div>${source}`,'cards');
@@ -247,8 +331,38 @@
   $('#results').addEventListener('focusin',event=>{const button=event.target.closest('[data-item]');if(button)showHover(button,true);}); $('#results').addEventListener('focusout',hideTips);
   $('#hover-tips').addEventListener('pointerenter',()=>clearTimeout(hideTimer)); $('#hover-tips').addEventListener('pointerleave',hideTips);
   window.addEventListener('scroll',placeTips,true); window.addEventListener('resize',hideTips);
-  $('#dialog-content').addEventListener('click',event=>{const button=event.target.closest('[data-inspect-step]');if(button)stepRelic(Number(button.dataset.inspectStep));});
-  $('#dialog-content').addEventListener('input',event=>{if(event.target.id==='detail-upgrade-level'&&event.target.checkValidity()){const level=Number(event.target.value);$('#upgraded-card').innerHTML=cards.html(cards.atLevel(inspectedCard,level),true,ui(),level);cards.fit($('#upgraded-card'));}});
+  $('#dialog-content').addEventListener('click',event=>{
+    const button=event.target.closest('button'); if(!button)return;
+    if('inspectStep' in button.dataset) stepRelic(Number(button.dataset.inspectStep));
+    if(button.id==='knowledge-layout') {
+      knowledgeView.stacked = !knowledgeView.stacked;
+      renderKnowledgeGroup();
+    } else if('knowledgeStep' in button.dataset) {
+      const total = knowledgeView.members.length;
+      knowledgeView.index = (knowledgeView.index + Number(button.dataset.knowledgeStep) + total) % total;
+      renderKnowledgeGroup();
+    } else if('knowledgeIndex' in button.dataset) {
+      knowledgeView.index = Number(button.dataset.knowledgeIndex);
+      updateKnowledgeSelection();
+    }
+  });
+  $('#dialog-content').addEventListener('change',event=>{
+    if(event.target.id==='knowledge-upgrade') {
+      knowledgeView.upgraded = event.target.checked;
+      renderKnowledgeGroup();
+    }
+  });
+  $('#dialog-content').addEventListener('input',event=>{
+    const input = event.target;
+    if (input.id==='knowledge-level' && input.value && input.checkValidity()) {
+      knowledgeView.levels.set(knowledgeView.index,Number(input.value));
+      renderKnowledgeGroup();
+    } else if(input.id==='detail-upgrade-level' && input.checkValidity()) {
+      const level=Number(input.value);
+      $('#upgraded-card').innerHTML=cards.html(cards.atLevel(inspectedCard,level),true,ui(),level);
+      cards.fit($('#upgraded-card'));
+    }
+  });
   $('#dialog-close').addEventListener('click',()=>$('#detail-dialog').close());
   $('#detail-dialog').addEventListener('click',event=>{if(event.target===$('#detail-dialog')){const rect=event.target.getBoundingClientRect();if(event.clientX<rect.left||event.clientX>rect.right||event.clientY<rect.top||event.clientY>rect.bottom)event.target.close();}});
   $('#detail-dialog').addEventListener('close',()=>lastFocus?.isConnected&&lastFocus.focus());

@@ -117,9 +117,9 @@ def build_junna(mod, commit, tree, blobs):
             names = set(rule.get('upgradedTips' if upgrade else 'tips', []))
             if definition.get('knowledge') or 'Knowledge' in names:
                 refs.append({'kind': 'mod', 'key': 'SHOUJOKAGEKIJUNNA-' + ('CHAIN_KNOWLEDGE' if design_id == 'JK126' else 'KNOWLEDGE')})
-            if design_id in groups or design_id == 'JK126':
+            if design_id == 'JK126' and design_id not in groups:
                 refs.append({'kind': 'text', 'name': loc['gameplay_ui']['JUNNA.KNOWLEDGE_GROUP'],
-                             'description': '\n'.join('[gold]' + definitions[key]['name'] + '[/gold]' for key, count in groups.get(design_id, {design_id: 1}).items() for _ in range(count))})
+                             'description': '[gold]' + definition['name'] + '[/gold]'})
             background = loc['gameplay_ui'].get('JUNNA.KNOWLEDGE_BACKGROUND.' + design_id)
             if background:
                 refs.append({'kind': 'text', 'name': loc['gameplay_ui']['JUNNA.KNOWLEDGE_BACKGROUND'], 'description': background})
@@ -157,6 +157,9 @@ def build_junna(mod, commit, tree, blobs):
                 'shine': int(re.search(r'ShineCard\((\d+)\)', source)[1]) if 'ShineCard(' in source else None,
                 'flavor': loc['cards'].get(item_id + '.flavor', ''), 'unresolved': sorted(set(missing+missing_plus)),
                 'tipRefs': tips(False), 'upgradedTipRefs': tips(True)}
+        if design_id in groups:
+            item['knowledgeGroup'] = [{'id': definitions[key]['modelId'], 'count': count}
+                                      for key, count in groups[design_id].items() if count > 0]
         if definition['type'] == '飞矢':
             item['arrowTurns'], item['upgradedArrowTurns'] = base['Turns'], plus['Turns']
         if item['maxUpgradeLevel'] is None:
