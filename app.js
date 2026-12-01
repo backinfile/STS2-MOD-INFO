@@ -44,6 +44,7 @@
     if (catalog.mods.some(entry => entry.id === params.get('mod'))) next.mod = params.get('mod');
     next.query = params.get('q') || '';
     for (const key of ['pool','type','cost']) next[key] = [...new Set((params.get(key) || '').split(',').filter(Boolean))];
+    next.pool = next.pool.filter(key => key !== 'misc');
     if (rarities[params.get('rarity')]) next.rarity = params.get('rarity');
     if (['cost','name','rarity'].includes(params.get('sort'))) next.sort = params.get('sort');
     next.upgraded = params.get('upgrade') === '1'; next.extra = params.get('unregistered') === '1';
@@ -178,7 +179,6 @@
   }
   function renderFilters() {
     const pools = [{key:state.mod,name:mod().character.name,image:mod().character.icon},{key:'colorless',name:'无色',image:'assets/game-ui/energy-colorless.png'},{key:'ancient',name:'先古',image:'assets/game-ui/pool-ancient.png'},{key:'curse',name:'诅咒'},{key:'status',name:'状态'},{key:'token',name:'衍生牌'}];
-    if (mod().cards.some(card=>libraryPool(card)==='misc')) pools.push({key:'misc',name:'非职业牌'});
     const types = [...new Set([...Object.keys(typeNames),...mod().cards.map(item=>item.type)])].map(key => ({key,name:ui().typeNames?.[key] || typeNames[key] || key,image:`assets/game-ui/type-sort-${{Attack:'attack',Skill:'skill',Power:'power'}[key] || 'other'}.png`}));
     $('.pool-filters').innerHTML = facetButtons('pool',pools,poolMatches);
     $('.type-filters').innerHTML = facetButtons('type',types.filter(entry=>entry.key!=='Quest'||mod().cards.some(item=>item.type==='Quest')),(item,key)=>item.type===key);
