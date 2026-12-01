@@ -4024,9 +4024,9 @@
         }
       ],
       "enabled": true,
-      "commit": "d8c1accf3273f8cc3dd71c88cc9b8283e633437b",
-      "upstreamUpdatedAt": "2026-11-29T07:01:03Z",
-      "syncedAt": "2026-12-01T01:39:29+00:00",
+      "commit": "9bbc1f3a0a63e4cbb922d5ccc0a939bc0ef2c6f4",
+      "upstreamUpdatedAt": "2026-11-30T08:27:39Z",
+      "syncedAt": "2026-12-01T02:32:09+00:00",
       "adapterVersion": 2,
       "cards": [
         {
@@ -6533,7 +6533,7 @@
           "rawDescription": "打出[gold]飞矢[/gold]时，获得{Block:diff()}点[gold]格挡[/gold]。",
           "image": "assets/junna/ShoujoKagekiJunna/images/cards/JA118.png",
           "type": "Power",
-          "rarity": "Uncommon",
+          "rarity": "Rare",
           "cost": 1,
           "upgradedCost": 1,
           "keywords": [],
@@ -8158,8 +8158,8 @@
           "className": "JunnaCardU_CARD_063",
           "sourcePath": "src/Models/CardCatalog.Generated.cs",
           "name": "轮到你了",
-          "description": "获得6点[gold]格挡[/gold]。\n所有目标为自己的[gold]飞矢[/gold]加速1回合。",
-          "upgradedDescription": "获得9点[gold]格挡[/gold]。\n所有目标为自己的[gold]飞矢[/gold]加速1回合。",
+          "description": "获得7点[gold]格挡[/gold]。\n所有目标为自己的[gold]飞矢[/gold]加速1回合。",
+          "upgradedDescription": "获得10点[gold]格挡[/gold]。\n所有目标为自己的[gold]飞矢[/gold]加速1回合。",
           "rawDescription": "获得{Block:diff()}点[gold]格挡[/gold]。\n所有目标为自己的[gold]飞矢[/gold]加速{N1:diff()}回合。",
           "image": "assets/junna/ShoujoKagekiJunna/images/cards/U_CARD_063.webp",
           "type": "Skill",
@@ -8374,8 +8374,8 @@
           "sourcePath": "src/Models/CardCatalog.Generated.cs",
           "name": "绝美的凋零",
           "description": "造成50点伤害。\n打出耗能为0的牌时，此牌加速1回合。",
-          "upgradedDescription": "造成50点伤害。\n当你打出耗能为0的牌时，此牌加速1回合。",
-          "rawDescription": "造成{Damage:diff()}点伤害。\n{IfUpgraded:show:当你|}打出耗能为{N1:diff()}的牌时，此牌加速{N2:diff()}回合。",
+          "upgradedDescription": "造成60点伤害。\n打出耗能为0的牌时，此牌加速1回合。",
+          "rawDescription": "造成{Damage:diff()}点伤害。\n打出耗能为{N1:diff()}的牌时，此牌加速{N2:diff()}回合。",
           "image": "assets/junna/ShoujoKagekiJunna/images/cards/U_CARD_181.jpg",
           "type": "Arrow",
           "rarity": "Uncommon",
@@ -8531,96 +8531,6 @@
               "upgraded": false,
               "description": "造成8点伤害。"
             },
-            {
-              "kind": "mod",
-              "key": "SHOUJOKAGEKIJUNNA-ARROW"
-            }
-          ]
-        },
-        {
-          "id": "JUNNA_U_CARD_187",
-          "designId": "U_CARD_187",
-          "className": "JunnaCardU_CARD_187",
-          "sourcePath": "src/Models/CardCatalog.Generated.cs",
-          "name": "愿望化作光芒",
-          "description": "打出一张造成16点伤害的[gold]流星[/gold]。\n为所有[gold]流星[/gold]附魔[gold]伶俐[/gold]4。",
-          "upgradedDescription": "打出一张造成16点伤害的[gold]流星[/gold]。\n为所有[gold]流星[/gold]附魔[gold]伶俐[/gold]6。",
-          "rawDescription": "打出一张造成{Damage:diff()}点伤害的[gold]流星[/gold]。\n为所有[gold]流星[/gold]附魔[gold]伶俐[/gold]{N1:diff()}。",
-          "image": "assets/junna/ShoujoKagekiJunna/images/cards/U_CARD_187.jpg",
-          "type": "Skill",
-          "rarity": "Uncommon",
-          "cost": 1,
-          "upgradedCost": 1,
-          "keywords": [],
-          "upgradedKeywords": [],
-          "maxUpgradeLevel": 1,
-          "cardPool": "junna",
-          "visualPool": "junna",
-          "libraryPool": "junna",
-          "inPool": true,
-          "isRegistered": true,
-          "isOption": false,
-          "shine": null,
-          "flavor": "",
-          "unresolved": [],
-          "tipRefs": [
-            {
-              "kind": "card",
-              "id": "JUNNA_JA81B",
-              "upgraded": false,
-              "description": "造成16点伤害。"
-            },
-            {
-              "kind": "mod",
-              "key": "SHOUJOKAGEKIJUNNA-ARROW"
-            }
-          ],
-          "upgradedTipRefs": [
-            {
-              "kind": "card",
-              "id": "JUNNA_JA81B",
-              "upgraded": false,
-              "description": "造成16点伤害。"
-            },
-            {
-              "kind": "mod",
-              "key": "SHOUJOKAGEKIJUNNA-ARROW"
-            }
-          ]
-        },
-        {
-          "id": "JUNNA_U_CARD_188",
-          "designId": "U_CARD_188",
-          "className": "JunnaCardU_CARD_188",
-          "sourcePath": "src/Models/CardCatalog.Generated.cs",
-          "name": "疾驰光年",
-          "description": "打出[gold]流星[/gold]时使其加速1回合，并且会造成25%额外伤害。",
-          "upgradedDescription": "打出[gold]流星[/gold]时使其加速1回合，并且会造成50%额外伤害。",
-          "rawDescription": "打出[gold]流星[/gold]时使其加速{N0:diff()}回合，并且会造成{N1:diff()}%额外伤害。",
-          "image": "assets/junna/ShoujoKagekiJunna/images/cards/U_CARD_188.jpg",
-          "type": "Power",
-          "rarity": "Uncommon",
-          "cost": 1,
-          "upgradedCost": 1,
-          "keywords": [],
-          "upgradedKeywords": [],
-          "maxUpgradeLevel": 1,
-          "cardPool": "junna",
-          "visualPool": "junna",
-          "libraryPool": "junna",
-          "inPool": true,
-          "isRegistered": true,
-          "isOption": false,
-          "shine": null,
-          "flavor": "",
-          "unresolved": [],
-          "tipRefs": [
-            {
-              "kind": "mod",
-              "key": "SHOUJOKAGEKIJUNNA-ARROW"
-            }
-          ],
-          "upgradedTipRefs": [
             {
               "kind": "mod",
               "key": "SHOUJOKAGEKIJUNNA-ARROW"
@@ -8837,9 +8747,12 @@
         "JUNNA_JK400B_POWER.title": "翱翔在天际",
         "JUNNA_JK400B_POWER.description": "回合结束时，打出[blue]1[/blue]张造成[blue]8[/blue]点伤害的[gold]流星[/gold]。",
         "JUNNA_JK400B_POWER.smartDescription": "回合结束时，打出[blue]{Repeat}[/blue]张造成[blue]{Damage}[/blue]点伤害的[gold]流星[/gold]。",
-        "JUNNA_U_CARD_188_POWER.title": "疾驰光年",
-        "JUNNA_U_CARD_188_POWER.description": "打出[gold]流星[/gold]时使其加速[blue]1[/blue]回合，并且[gold]流星[/gold]会造成[blue]25[/blue]%额外伤害。",
-        "JUNNA_U_CARD_188_POWER.smartDescription": "打出[gold]流星[/gold]时使其加速[blue]{Turns}[/blue]回合，并且[gold]流星[/gold]会造成[blue]{Amount}[/blue]%额外伤害。"
+        "JUNNA_U_CARD_188_POWER.title": "疾驰光年·加速",
+        "JUNNA_U_CARD_188_POWER.description": "打出[gold]流星[/gold]时使其加速[blue]1[/blue]回合。",
+        "JUNNA_U_CARD_188_POWER.smartDescription": "打出[gold]流星[/gold]时使其加速[blue]{Amount}[/blue]回合。",
+        "JUNNA_U_CARD_188_DAMAGE_POWER.title": "疾驰光年·增伤",
+        "JUNNA_U_CARD_188_DAMAGE_POWER.description": "[gold]流星[/gold]会造成[blue]25[/blue]%额外伤害。",
+        "JUNNA_U_CARD_188_DAMAGE_POWER.smartDescription": "[gold]流星[/gold]会造成[blue]{Amount}[/blue]%额外伤害。"
       },
       "rendering": {
         "frameHsv": [
@@ -8858,7 +8771,7 @@
       },
       "character": {
         "name": "星见纯那",
-        "description": "圣翔音乐学园第99期生。",
+        "description": "此刻站在这里的我，才是耀眼的主角——星见纯那！",
         "image": "assets/junna/ShoujoKagekiJunna/images/character_select/motion_poster.png",
         "icon": "assets/junna/ShoujoKagekiJunna/images/character_select_icon.png",
         "hp": 70,

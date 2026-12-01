@@ -200,17 +200,13 @@
     "JUNNA_U_CARD_179.title": "我的话语",
     "JUNNA_U_CARD_179.description": "造成{Damage:diff()}点伤害。\n[gold]闪耀[/gold]耗尽时，永久[gold]升级[/gold]牌组中的{N1:diff()}张随机[gold]知识[/gold]牌。",
     "JUNNA_U_CARD_181.title": "绝美的凋零",
-    "JUNNA_U_CARD_181.description": "造成{Damage:diff()}点伤害。\n{IfUpgraded:show:当你|}打出耗能为{N1:diff()}的牌时，此牌加速{N2:diff()}回合。",
+    "JUNNA_U_CARD_181.description": "造成{Damage:diff()}点伤害。\n打出耗能为{N1:diff()}的牌时，此牌加速{N2:diff()}回合。",
     "JUNNA_U_CARD_184.title": "仰望到此为止",
     "JUNNA_U_CARD_184.description": "造成{Damage:diff()}点伤害。\n本场战斗中每打出过一种耗能不同的牌，此牌耗能就减少{N1:diff()}{energyPrefix:energyIcons(1)}。",
     "JUNNA_U_CARD_185.title": "切磋",
     "JUNNA_U_CARD_185.description": "造成{Damage:diff()}点伤害。\n[gold]闪耀[/gold]耗尽时，向牌组中添加{N1:diff()}张[gold]朋友！[/gold]",
     "JUNNA_U_CARD_186.title": "无数星辰",
     "JUNNA_U_CARD_186.description": "打出{N0:diff()}张造成{Damage:diff()}点伤害的[gold]流星[/gold]。",
-    "JUNNA_U_CARD_187.title": "愿望化作光芒",
-    "JUNNA_U_CARD_187.description": "打出一张造成{Damage:diff()}点伤害的[gold]流星[/gold]。\n为所有[gold]流星[/gold]附魔[gold]伶俐[/gold]{N1:diff()}。",
-    "JUNNA_U_CARD_188.title": "疾驰光年",
-    "JUNNA_U_CARD_188.description": "打出[gold]流星[/gold]时使其加速{N0:diff()}回合，并且会造成{N1:diff()}%额外伤害。",
     "JUNNA_ARROW_TARGET_SELF.title": "自己",
     "JUNNA_ARROW_TARGET_SELF.description": "目标为自己的[gold]飞矢[/gold]加速1回合。",
     "JUNNA_ARROW_TARGET_ENEMY.title": "敌人",
@@ -233,12 +229,16 @@
     "JUNNA_JA105.title": "加速",
     "JUNNA_JA105.description": "打出[gold]飞矢[/gold]时使其[gold]加速[/gold]{N0:diff()}回合，并使其获得[gold]消耗[/gold]。",
     "JUNNA_JA205.title": "沸腾的热情",
-    "JUNNA_JA205.description": "[gold]飞矢[/gold]造成{N0:diff()}%额外伤害。"
+    "JUNNA_JA205.description": "[gold]飞矢[/gold]造成{N0:diff()}%额外伤害。",
+    "JUNNA_U_CARD_187.title": "愿望化作光芒",
+    "JUNNA_U_CARD_187.description": "打出一张造成{Damage:diff()}点伤害的[gold]流星[/gold]。\n为所有[gold]流星[/gold]附魔[gold]伶俐[/gold]{N1:diff()}。",
+    "JUNNA_U_CARD_188.title": "疾驰光年",
+    "JUNNA_U_CARD_188.description": "打出[gold]流星[/gold]时使其加速{N0:diff()}回合，并且会造成{N1:diff()}%额外伤害。"
   },
   "ShoujoKagekiJunna/localization/zhs/characters.json": {
     "JUNNA.title": "星见纯那",
     "JUNNA.titleObject": "星见纯那",
-    "JUNNA.description": "圣翔音乐学园第99期生。",
+    "JUNNA.description": "此刻站在这里的我，才是耀眼的主角——星见纯那！",
     "JUNNA.pronounSubject": "她",
     "JUNNA.pronounObject": "她",
     "JUNNA.pronounPossessive": "她的",
@@ -263,6 +263,12 @@
     "JUNNA_STAGE_GIRL_NOTES.pages.STUDY.description": "你把九页心得仔细读完，将那些熟悉的动作重新记在心里。",
     "JUNNA_STAGE_GIRL_NOTES.pages.PRACTICE.description": "你对照手册反复思索，终于理清了先前的疑问。",
     "JUNNA_STAGE_GIRL_NOTES.pages.LEAVE.description": "你合上手册，走回石阶。"
+  },
+  "ShoujoKagekiJunna/localization/zhs/ftues.json": {
+    "JUNNA_ARROW_FTUE_TITLE": "提示：飞矢",
+    "JUNNA_ARROW_FTUE_DESCRIPTION": "[gold]飞矢[/gold]打出后会先[b]布置[/b]在场上，并显示剩余准备回合数。\n\n每当你的回合开始时，已布置的飞矢回合数会[blue]-1[/blue]；归零时自动释放并触发效果。悬停可预览卡牌详情。",
+    "JUNNA_KNOWLEDGE_FTUE_TITLE": "提示：知识",
+    "JUNNA_KNOWLEDGE_FTUE_DESCRIPTION": "获得[gold]知识[/gold]牌时，会同时获得同组的[b]关联牌[/b]。\n\n悬停时滚动滚轮或右键检视，可查看整组关联牌；战斗中悬停还会标出关联牌所在位置。"
   },
   "ShoujoKagekiJunna/localization/zhs/gameplay_ui.json": {
     "JUNNA.SELECT_DAMAGE_CARD": "选择一张牌",
@@ -366,9 +372,12 @@
     "JUNNA_JK400B_POWER.title": "翱翔在天际",
     "JUNNA_JK400B_POWER.description": "回合结束时，打出[blue]1[/blue]张造成[blue]8[/blue]点伤害的[gold]流星[/gold]。",
     "JUNNA_JK400B_POWER.smartDescription": "回合结束时，打出[blue]{Repeat}[/blue]张造成[blue]{Damage}[/blue]点伤害的[gold]流星[/gold]。",
-    "JUNNA_U_CARD_188_POWER.title": "疾驰光年",
-    "JUNNA_U_CARD_188_POWER.description": "打出[gold]流星[/gold]时使其加速[blue]1[/blue]回合，并且[gold]流星[/gold]会造成[blue]25[/blue]%额外伤害。",
-    "JUNNA_U_CARD_188_POWER.smartDescription": "打出[gold]流星[/gold]时使其加速[blue]{Turns}[/blue]回合，并且[gold]流星[/gold]会造成[blue]{Amount}[/blue]%额外伤害。"
+    "JUNNA_U_CARD_188_POWER.title": "疾驰光年·加速",
+    "JUNNA_U_CARD_188_POWER.description": "打出[gold]流星[/gold]时使其加速[blue]1[/blue]回合。",
+    "JUNNA_U_CARD_188_POWER.smartDescription": "打出[gold]流星[/gold]时使其加速[blue]{Amount}[/blue]回合。",
+    "JUNNA_U_CARD_188_DAMAGE_POWER.title": "疾驰光年·增伤",
+    "JUNNA_U_CARD_188_DAMAGE_POWER.description": "[gold]流星[/gold]会造成[blue]25[/blue]%额外伤害。",
+    "JUNNA_U_CARD_188_DAMAGE_POWER.smartDescription": "[gold]流星[/gold]会造成[blue]{Amount}[/blue]%额外伤害。"
   },
   "ShoujoKagekiJunna/localization/zhs/relics.json": {
     "JUNNA_GREEN_GEM.title": "绿色宝石",
@@ -382,7 +391,7 @@
     "JUNNA_YOUR_KNOWLEDGE_SHINES_FOREVER.flavor": ""
   },
   "data/card-pool.json": {
-    "revision": 6521,
+    "revision": 6531,
     "cards": [
       {
         "id": "JA15",
@@ -2207,7 +2216,7 @@
         "type": "能力",
         "target": "Self",
         "arrowSubtype": "技能",
-        "rarity": "罕见",
+        "rarity": "稀有",
         "pool": true,
         "knowledge": false,
         "exhaust": false,
@@ -3410,8 +3419,8 @@
         "values": [
           {
             "name": "Block",
-            "base": 6,
-            "upgraded": 9
+            "base": 7,
+            "upgraded": 10
           },
           {
             "name": "N1",
@@ -3419,8 +3428,8 @@
             "upgraded": 1
           }
         ],
-        "text": "获得6点格挡。所有目标为自己的飞矢加速1回合。",
-        "upgradedText": "获得9点格挡。所有目标为自己的飞矢加速1回合。"
+        "text": "获得7点格挡。所有目标为自己的飞矢加速1回合。",
+        "upgradedText": "获得10点格挡。所有目标为自己的飞矢加速1回合。"
       },
       {
         "id": "U_CARD_079",
@@ -3601,7 +3610,7 @@
           {
             "name": "Damage",
             "base": 50,
-            "upgraded": 50
+            "upgraded": 60
           },
           {
             "name": "N1",
@@ -3620,7 +3629,7 @@
           }
         ],
         "text": "造成50点伤害。打出耗能为0的牌时，此牌加速1回合。",
-        "upgradedText": "造成50点伤害。当你打出耗能为0的牌时，此牌加速1回合。",
+        "upgradedText": "造成60点伤害。打出耗能为0的牌时，此牌加速1回合。",
         "arrowFocus": {
           "x": 0.26,
           "y": 0.46
@@ -3736,80 +3745,6 @@
         ],
         "text": "打出3张造成8点伤害的流星。",
         "upgradedText": "打出4张造成8点伤害的流星。"
-      },
-      {
-        "id": "U_CARD_187",
-        "modelId": "JUNNA_U_CARD_187",
-        "className": "JunnaCardU_CARD_187",
-        "name": "愿望化作光芒",
-        "cost": 1,
-        "upgradedCost": 1,
-        "costsX": false,
-        "type": "技能",
-        "target": "Self",
-        "arrowSubtype": "技能",
-        "rarity": "罕见",
-        "pool": true,
-        "knowledge": false,
-        "exhaust": false,
-        "upgradedExhaust": false,
-        "retain": false,
-        "upgradedRetain": false,
-        "innate": false,
-        "upgradedInnate": false,
-        "damageCapable": false,
-        "portrait": "U_CARD_187.jpg",
-        "values": [
-          {
-            "name": "Damage",
-            "base": 16,
-            "upgraded": 16
-          },
-          {
-            "name": "N1",
-            "base": 4,
-            "upgraded": 6
-          }
-        ],
-        "text": "打出一张造成16点伤害的流星。为所有流星附魔伶俐4。",
-        "upgradedText": "打出一张造成16点伤害的流星。为所有流星附魔伶俐6。"
-      },
-      {
-        "id": "U_CARD_188",
-        "modelId": "JUNNA_U_CARD_188",
-        "className": "JunnaCardU_CARD_188",
-        "name": "疾驰光年",
-        "cost": 1,
-        "upgradedCost": 1,
-        "costsX": false,
-        "type": "能力",
-        "target": "Self",
-        "arrowSubtype": "技能",
-        "rarity": "罕见",
-        "pool": true,
-        "knowledge": false,
-        "exhaust": false,
-        "upgradedExhaust": false,
-        "retain": false,
-        "upgradedRetain": false,
-        "innate": false,
-        "upgradedInnate": false,
-        "damageCapable": false,
-        "portrait": "U_CARD_188.jpg",
-        "values": [
-          {
-            "name": "N0",
-            "base": 1,
-            "upgraded": 1
-          },
-          {
-            "name": "N1",
-            "base": 25,
-            "upgraded": 50
-          }
-        ],
-        "text": "打出流星时使其加速1回合，并且会造成25%额外伤害。",
-        "upgradedText": "打出流星时使其加速1回合，并且会造成50%额外伤害。"
       }
     ],
     "groups": [
@@ -4429,6 +4364,80 @@
         ],
         "text": "飞矢造成25%额外伤害。",
         "upgradedText": "飞矢造成50%额外伤害。"
+      },
+      {
+        "id": "U_CARD_187",
+        "modelId": "JUNNA_U_CARD_187",
+        "className": "JunnaCardU_CARD_187",
+        "name": "愿望化作光芒",
+        "cost": 1,
+        "upgradedCost": 1,
+        "costsX": false,
+        "type": "技能",
+        "target": "Self",
+        "arrowSubtype": "技能",
+        "rarity": "罕见",
+        "pool": false,
+        "knowledge": false,
+        "exhaust": false,
+        "upgradedExhaust": false,
+        "retain": false,
+        "upgradedRetain": false,
+        "innate": false,
+        "upgradedInnate": false,
+        "damageCapable": false,
+        "portrait": "U_CARD_187.jpg",
+        "values": [
+          {
+            "name": "Damage",
+            "base": 16,
+            "upgraded": 16
+          },
+          {
+            "name": "N1",
+            "base": 4,
+            "upgraded": 6
+          }
+        ],
+        "text": "打出一张造成16点伤害的流星。为所有流星附魔伶俐4。",
+        "upgradedText": "打出一张造成16点伤害的流星。为所有流星附魔伶俐6。"
+      },
+      {
+        "id": "U_CARD_188",
+        "modelId": "JUNNA_U_CARD_188",
+        "className": "JunnaCardU_CARD_188",
+        "name": "疾驰光年",
+        "cost": 1,
+        "upgradedCost": 1,
+        "costsX": false,
+        "type": "能力",
+        "target": "Self",
+        "arrowSubtype": "技能",
+        "rarity": "罕见",
+        "pool": false,
+        "knowledge": false,
+        "exhaust": false,
+        "upgradedExhaust": false,
+        "retain": false,
+        "upgradedRetain": false,
+        "innate": false,
+        "upgradedInnate": false,
+        "damageCapable": false,
+        "portrait": "U_CARD_188.jpg",
+        "values": [
+          {
+            "name": "N0",
+            "base": 1,
+            "upgraded": 1
+          },
+          {
+            "name": "N1",
+            "base": 25,
+            "upgraded": 50
+          }
+        ],
+        "text": "打出流星时使其加速1回合，并且会造成25%额外伤害。",
+        "upgradedText": "打出流星时使其加速1回合，并且会造成50%额外伤害。"
       }
     ],
     "startingHp": 70,
@@ -5420,19 +5429,14 @@
       "U_CARD_188": {
         "fields": {
           "Turns": "N0",
-          "Amount": "N1"
+          "DamagePercent": "N1"
         },
         "tips": [
           "Arrow"
         ],
         "upgradedTips": [
           "Arrow"
-        ],
-        "power": {
-          "description": "AmountAndTurns",
-          "amount": "Amount",
-          "single": false
-        }
+        ]
       }
     }
   },
