@@ -1370,6 +1370,11 @@
       "gitBlob": "344bcf2a68b88cdf2e6c22c53ffd8dc5d61d9aad",
       "sha256": "3d3e3adf1b1fb9be0264ef4016037a782347da139b452a94f39de4f774ceaf03"
     },
+    "src/UI/Cards/CardLibraryVisibility.cs": {
+      "bytes": 3117,
+      "gitBlob": "a21cc1c16936e6453187459f12a36d26c5fe6b7e",
+      "sha256": "8c35e479f2811e5a54a94f42854c9af56a1795d6ef5145e2dc1cf26f191fdf34"
+    },
     "upstream/shine/resources/ShoujoKagekiCore/localization/zhs/card_keywords.json": {
       "bytes": 136,
       "commit": "ebcdca71d0ba33c5ecca2518036c0ee69bcab965",
