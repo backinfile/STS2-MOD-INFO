@@ -16,6 +16,7 @@ def junna_paths(tree):
         path in ['data/card-pool.json', 'data/card-rules.json']
         or path.startswith('src/Models/') and path.endswith('.cs')
         or path in ['src/UI/Arrows/ArrowCardPresentation.cs', 'src/UI/Arrows/ArrowPortraitTexture.cs',
+                    'src/UI/Cards/CardLibraryVisibility.cs',
                     'src/Combat/Knowledge/KnowledgeCombat.cs', 'ShoujoKagekiJunna/scripts/character_select_layers.gd']
         or path.startswith(PREFIX + 'localization/zhs/') and path.endswith('.json')
         or path.startswith(PREFIX + 'images/') and path.endswith(('.png', '.jpg', '.webp', '.svg'))
@@ -145,14 +146,20 @@ def build_junna(mod, commit, tree, blobs):
             return refs
         flags = ['Exhaust', 'Retain', 'Innate', 'Ethereal']
         limit = re.search(r'MaxUpgradeLevel\s*=>\s*(\d+|int.MaxValue)', source)
+        rarity = RARITIES[definition['rarity']]
+        # CardLibraryCharacterFilter keeps starters and Ancients in the character filter.
+        # Regular cards need Pool=true; the rest appear in the library's miscellaneous filter.
+        character_filter = rarity in ('Basic', 'Ancient') or (
+            definition['pool'] and rarity in ('Common', 'Uncommon', 'Rare'))
         item = {'id': item_id, 'designId': design_id, 'className': definition['className'], 'sourcePath': path,
                 'name': loc['cards'][item_id + '.title'], 'description': description, 'upgradedDescription': upgraded,
                 'rawDescription': raw, 'image': asset(PREFIX + 'images/cards/' + definition['portrait']),
-                'type': TYPES[definition['type']], 'rarity': RARITIES[definition['rarity']],
+                'type': TYPES[definition['type']], 'rarity': rarity,
                 'cost': 'X' if definition['costsX'] else definition['cost'], 'upgradedCost': 'X' if definition['costsX'] else definition['upgradedCost'],
                 'keywords': [k for k in flags if definition.get(k[0].lower()+k[1:])],
                 'upgradedKeywords': [k for k in flags if definition.get('upgraded'+k)],
                 'maxUpgradeLevel': None if limit and limit[1] == 'int.MaxValue' else int(limit[1]) if limit else 1, 'cardPool': mod['id'], 'visualPool': mod['id'],
+                'libraryPool': mod['id'] if character_filter else 'misc',
                 'inPool': definition['pool'], 'isRegistered': not definition.get('choiceOnly', False), 'isOption': definition.get('choiceOnly', False),
                 'shine': int(re.search(r'ShineCard\((\d+)\)', source)[1]) if 'ShineCard(' in source else None,
                 'flavor': loc['cards'].get(item_id + '.flavor', ''), 'unresolved': sorted(set(missing+missing_plus)),

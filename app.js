@@ -157,7 +157,8 @@
     if(!searchCache.has(key))searchCache.set(key,`${item.name} ${upgraded && item.upgradedDescription != null ? item.upgradedDescription : item.description} ${item.id} ${item.shine ? '闪耀' : ''} ${((upgraded ? item.upgradedKeywords : item.keywords) || []).map(key => cards.keywordNames[key] || key).join(' ')} ${tipsFor(item,upgraded).map(tip=>tip.name).join(' ')}`.replace(/\[[^\]]*\]/g,'').toLowerCase());
     return searchCache.get(key);
   }
-  function poolMatches(item,key) { return key === 'ancient' ? item.rarity === 'Ancient' : item.cardPool === key; }
+  const libraryPool = card => card.libraryPool ?? card.cardPool;
+  function poolMatches(item,key) { return key === 'ancient' ? item.rarity === 'Ancient' : libraryPool(item) === key; }
   function costMatches(item,key) { const value = energy(item); return key === '3+' ? typeof value === 'number' && value >= 3 : String(value) === key; }
   function matches(item,ignore) {
     return (state.extra || item.isRegistered !== false)
@@ -177,6 +178,7 @@
   }
   function renderFilters() {
     const pools = [{key:state.mod,name:mod().character.name,image:mod().character.icon},{key:'colorless',name:'无色',image:'assets/game-ui/energy-colorless.png'},{key:'ancient',name:'先古',image:'assets/game-ui/pool-ancient.png'},{key:'curse',name:'诅咒'},{key:'status',name:'状态'},{key:'token',name:'衍生牌'}];
+    if (mod().cards.some(card=>libraryPool(card)==='misc')) pools.push({key:'misc',name:'非职业牌'});
     const types = [...new Set([...Object.keys(typeNames),...mod().cards.map(item=>item.type)])].map(key => ({key,name:ui().typeNames?.[key] || typeNames[key] || key,image:`assets/game-ui/type-sort-${{Attack:'attack',Skill:'skill',Power:'power'}[key] || 'other'}.png`}));
     $('.pool-filters').innerHTML = facetButtons('pool',pools,poolMatches);
     $('.type-filters').innerHTML = facetButtons('type',types.filter(entry=>entry.key!=='Quest'||mod().cards.some(item=>item.type==='Quest')),(item,key)=>item.type===key);
@@ -211,13 +213,13 @@
       $('#result-count').textContent=String(items.length); $('#reset-filters').hidden=true; return;
     }
     const isCards=category==='cards', items=mod()[category].filter(item=>isCards?matches(item):searchText(item).includes(state.query.trim().toLowerCase()));
-    const poolOrder = [state.mod,'colorless','ancient','curse','status','token','unregistered'];
+    const poolOrder = [state.mod,'colorless','ancient','curse','status','token','misc','unregistered'];
     const rank = item => rarityOrder.indexOf(item.rarity) < 0 ? 99 : rarityOrder.indexOf(item.rarity), compareId = (a,b) => a.id.localeCompare(b.id,'en');
     items.sort((a,b)=>{
       if(state.sort==='name') return a.name.localeCompare(b.name,'zh-CN')||compareId(a,b);
       if(state.sort==='cost') { const value=item=>energy(item)==='X'?100:Number(energy(item)); return value(a)-value(b)||compareId(a,b); }
       if(state.sort==='rarity') return rank(a)-rank(b)||compareId(a,b);
-      return isCards?(poolOrder.indexOf(a.cardPool)-poolOrder.indexOf(b.cardPool)||rank(a)-rank(b)||compareId(a,b)):compareId(a,b);
+      return isCards?(poolOrder.indexOf(libraryPool(a))-poolOrder.indexOf(libraryPool(b))||rank(a)-rank(b)||compareId(a,b)):compareId(a,b);
     });
     $('#results').innerHTML=items.length?(isCards?items.map(cardEntry).join(''):renderArtifacts(items)):`<div class="empty-state">${escape(isCards?(window.GAME_UI.localization.card_library?.NO_RESULTS||'没有找到牌'):'无匹配结果')}</div>`;
     $('#result-count').textContent=isCards?(window.GAME_UI.localization.card_library?.CARD_COUNT||'{Amount}张牌').replace('{Amount}',items.length):String(items.length);
