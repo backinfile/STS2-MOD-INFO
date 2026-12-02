@@ -69,7 +69,7 @@
     "JUNNA_JK82.description": "[gold]知识[/gold]。\n获得{N0:diff()}{energyPrefix:energyIcons(1)}。\n[gold]升级[/gold]时单独获得一张[gold]新知[/gold]。\n可多次[gold]升级[/gold]。",
     "JUNNA_JK82B.title": "新知",
     "JUNNA_JK82B.description": "[gold]知识[/gold]。\n抽{N0:diff()}张牌。",
-    "JUNNA_JA76.title": "横扫",
+    "JUNNA_JA76.title": "炽热之星",
     "JUNNA_JA76.description": "对所有敌人造成{Damage:diff()}点伤害。\n分别打出一张造成等量伤害的[gold]流星[/gold]。",
     "JUNNA_JA80.title": "启明星",
     "JUNNA_JA80.description": "获得{IfUpgraded:show:{energyPrefix:energyIcons(3)}|{energyPrefix:energyIcons(2)}}。",
@@ -126,7 +126,7 @@
     "JUNNA_JF13.description": "获得{Block:diff()}点[gold]格挡[/gold]。\n抽{N1:diff()}张牌。",
     "JUNNA_JA144.title": "稳步前进",
     "JUNNA_JA144.description": "回合开始时，获得{N0:diff()}张[gold]更近一步[/gold]。",
-    "JUNNA_JA145.title": "瞄准射击",
+    "JUNNA_JA145.title": "疾驰",
     "JUNNA_JA145.description": "造成{Damage:diff()}点伤害。\n随机一个[gold]飞矢[/gold]加速{N1:diff()}回合， 重复{N2:diff()}次。",
     "JUNNA_JA176.title": "星群",
     "JUNNA_JA176.description": "创建所有布置中[gold]飞矢[/gold]的[gold]消耗[/gold]复制。",
@@ -143,9 +143,9 @@
     "JUNNA_JK260.description": "每回合第一次打出[gold]知识[/gold]牌后，获得{N0:diff()}点[gold]力量[/gold]。",
     "JUNNA_U_CARD_005.title": "星屑",
     "JUNNA_U_CARD_005.description": "造成{Damage:diff()}点伤害。\n打出{N1:diff()}张自身的复制。",
-    "JUNNA_JK272.title": "失势",
+    "JUNNA_JK272.title": "给英雄以试炼",
     "JUNNA_JK272.description": "[gold]知识[/gold]。\n给予所有敌人{N0:diff()}层[gold]虚弱[/gold]。",
-    "JUNNA_JK272B.title": "一无所有",
+    "JUNNA_JK272B.title": "给圣者以诱惑",
     "JUNNA_JK272B.description": "[gold]知识[/gold]。\n给予所有敌人{N0:diff()}层[gold]易伤[/gold]。",
     "JUNNA_JK274.title": "慎言",
     "JUNNA_JK274.description": "[gold]知识[/gold]。\n获得{Block:diff()}点[gold]格挡[/gold]。",
@@ -168,7 +168,7 @@
     "JUNNA_U_CARD_013.description": "作为[gold]飞矢[/gold]目标的敌人对你造成的攻击伤害降低{N0:diff()}%，持续{N1:diff()}回合。",
     "JUNNA_U_CARD_016.title": "呼喊与回应",
     "JUNNA_U_CARD_016.description": "打出[gold]知识[/gold]牌后，抽{N0:diff()}张牌。\n（每次在[gold]知识[/gold]、[gold]飞矢[/gold]、[gold]闪耀[/gold]中轮换）",
-    "JUNNA_U_CARD_017.title": "猛烈",
+    "JUNNA_U_CARD_017.title": "超越极限",
     "JUNNA_U_CARD_017.description": "造成{CalculatedDamage:diff()}点伤害。\n[gold]手牌[/gold]中[gold]知识[/gold]、[gold]飞矢[/gold]、[gold]闪耀[/gold]每有一类，伤害增加{N1:diff()}点。",
     "JUNNA_JK400B.title": "翱翔在天际",
     "JUNNA_JK400B.description": "回合结束时，打出一张造成{Damage:diff()}点伤害的[gold]流星[/gold]。",
@@ -179,7 +179,7 @@
     "JUNNA_U_CARD_032.title": "星光迸发",
     "JUNNA_U_CARD_032.description": "造成{Damage:diff()}点伤害。\n获得{energyPrefix:energyIcons(3)}。",
     "JUNNA_U_CARD_033.title": "超常发挥",
-    "JUNNA_U_CARD_033.description": "本回合造成的攻击伤害翻倍。",
+    "JUNNA_U_CARD_033.description": "本回合造成的攻击伤害翻三倍。",
     "JUNNA_U_CARD_034.title": "准备",
     "JUNNA_U_CARD_034.description": "抽{N0:diff()}张牌。\n溢出的牌作为{N1:diff()}回合的[gold]飞矢[/gold]打出。",
     "JUNNA_U_CARD_036.title": "拔去獠牙",
@@ -188,16 +188,16 @@
     "JUNNA_U_CARD_044.description": "[gold]知识[/gold]。\n造成{Damage:diff()}点伤害。\n获得{Block:diff()}点[gold]格挡[/gold]。",
     "JUNNA_U_CARD_045.title": "温柔的星光",
     "JUNNA_U_CARD_045.description": "获得{Block:diff()}点[gold]格挡[/gold]。\n每回合你第一次打出这张牌时，获得{energyPrefix:energyIcons(1)}。",
-    "JUNNA_U_CARD_063.title": "轮到你了",
+    "JUNNA_U_CARD_063.title": "支撑着我",
     "JUNNA_U_CARD_063.description": "获得{Block:diff()}点[gold]格挡[/gold]。\n所有目标为自己的[gold]飞矢[/gold]加速{N1:diff()}回合。",
     "JUNNA_U_CARD_079.title": "开辟前路",
     "JUNNA_U_CARD_079.description": "造成{Damage:diff()}点伤害。\n所有以该敌人为目标的[gold]飞矢[/gold]加速{N1:diff()}回合。",
     "JUNNA_U_CARD_130.title": "星轨",
     "JUNNA_U_CARD_130.description": "造成{Damage:diff()}点伤害。\n每有一个布置的[gold]飞矢[/gold]，伤害增加{N1:diff()}。",
-    "JUNNA_U_CARD_178.title": "继续战斗",
+    "JUNNA_U_CARD_178.title": "一次次跨越",
     "JUNNA_U_CARD_178.selectionScreenPrompt": "选择{N1}张弃牌堆中的牌。",
     "JUNNA_U_CARD_178.description": "造成{Damage:diff()}点伤害。\n将[gold]弃牌堆[/gold]中的{N1:diff()}张牌作为{N2:diff()}回合的[gold]飞矢[/gold]打出。",
-    "JUNNA_U_CARD_179.title": "我的话语",
+    "JUNNA_U_CARD_179.title": "灵魂碰撞",
     "JUNNA_U_CARD_179.description": "造成{Damage:diff()}点伤害。\n[gold]闪耀[/gold]耗尽时，永久[gold]升级[/gold]牌组中的{N1:diff()}张随机[gold]知识[/gold]牌。",
     "JUNNA_U_CARD_181.title": "绝美的凋零",
     "JUNNA_U_CARD_181.description": "造成{Damage:diff()}点伤害。\n打出耗能为{N1:diff()}的牌时，此牌加速{N2:diff()}回合。",
@@ -207,6 +207,10 @@
     "JUNNA_U_CARD_185.description": "造成{Damage:diff()}点伤害。\n[gold]闪耀[/gold]耗尽时，向牌组中添加{N1:diff()}张[gold]朋友！[/gold]",
     "JUNNA_U_CARD_186.title": "无数星辰",
     "JUNNA_U_CARD_186.description": "打出{N0:diff()}张造成{Damage:diff()}点伤害的[gold]流星[/gold]。",
+    "JUNNA_U_CARD_206.title": "相连的星",
+    "JUNNA_U_CARD_206.description": "每打出{N0:diff()}张耗能为{N1:diff()}的牌，获得{energyPrefix:energyIcons(1)}。",
+    "JUNNA_U_CARD_207.title": "以光开路",
+    "JUNNA_U_CARD_207.description": "造成{Damage:diff()}点伤害。\n本回合你的下一张耗能不低于{N1:diff()}的牌耗能变为{N2:diff()}。",
     "JUNNA_ARROW_TARGET_SELF.title": "自己",
     "JUNNA_ARROW_TARGET_SELF.description": "目标为自己的[gold]飞矢[/gold]加速1回合。",
     "JUNNA_ARROW_TARGET_ENEMY.title": "敌人",
@@ -287,9 +291,7 @@
     "JUNNA.KNOWLEDGE_BACKGROUND.JK49B": "莎士比亚《哈姆雷特》第三幕第一场：承受命运的投石与飞箭。",
     "JUNNA.KNOWLEDGE_BACKGROUND.JK206": "《哈姆雷特》第二幕第二场，波洛涅斯问哈姆雷特读些什么，得到“文字，文字，文字”的回答。",
     "JUNNA.KNOWLEDGE_BACKGROUND.JK206B": "《哈姆雷特》第二幕第二场，波洛涅斯问哈姆雷特读些什么，得到“文字，文字，文字”的回答。",
-    "JUNNA.KNOWLEDGE_BACKGROUND.JK235": "《理想の国語教科書》是齐藤孝编著的名文选读集，收录莎士比亚、歌德等作家的作品。纯那从小学阅读此书，开始感受到语言的力量。",
-    "JUNNA.KNOWLEDGE_BACKGROUND.JK272": "莎士比亚悲剧《李尔王》中，交出国土的老王逐渐失去权势与庇护，流落荒野。",
-    "JUNNA.KNOWLEDGE_BACKGROUND.JK272B": "《李尔王》第三幕第四场，从风雨中衣衫褴褛的处境思考人失去衣物与庇护后的脆弱。"
+    "JUNNA.KNOWLEDGE_BACKGROUND.JK235": "《理想の国語教科書》是齐藤孝编著的名文选读集，收录莎士比亚、歌德等作家的作品。纯那从小学阅读此书，开始感受到语言的力量。"
   },
   "ShoujoKagekiJunna/localization/zhs/potions.json": {
     "JUNNA_KNOWLEDGE_POTION.title": "知识药水",
@@ -343,7 +345,7 @@
     "JUNNA_JA144_POWER.title": "稳步前进",
     "JUNNA_JA144_POWER.description": "回合开始时，获得[blue]1[/blue]张[gold]更近一步[/gold]。",
     "JUNNA_JA144_POWER.smartDescription": "回合开始时，获得[blue]{Amount}[/blue]张[gold]更近一步[/gold]。",
-    "JUNNA_JK235_POWER.description": "打出[gold]知识[/gold]牌后，对随机敌人造成[blue]4[/blue]点伤害。",
+    "JUNNA_JK235_POWER.description": "打出[gold]知识[/gold]牌后，对随机敌人造成[blue]3[/blue]点伤害。",
     "JUNNA_JK235_POWER.smartDescription": "打出[gold]知识[/gold]牌后，对随机敌人造成[blue]{Damage}[/blue]点伤害。",
     "JUNNA_JK235_POWER.title": "理想的国语教科书",
     "JUNNA_JK127_POWER.description": "战斗结束后，可以单独复制牌组中的[blue]1[/blue]张[gold]知识[/gold]牌。",
@@ -377,7 +379,16 @@
     "JUNNA_U_CARD_188_POWER.smartDescription": "打出[gold]流星[/gold]时使其加速[blue]{Amount}[/blue]回合。",
     "JUNNA_U_CARD_188_DAMAGE_POWER.title": "疾驰光年·增伤",
     "JUNNA_U_CARD_188_DAMAGE_POWER.description": "[gold]流星[/gold]会造成[blue]25[/blue]%额外伤害。",
-    "JUNNA_U_CARD_188_DAMAGE_POWER.smartDescription": "[gold]流星[/gold]会造成[blue]{Amount}[/blue]%额外伤害。"
+    "JUNNA_U_CARD_188_DAMAGE_POWER.smartDescription": "[gold]流星[/gold]会造成[blue]{Amount}[/blue]%额外伤害。",
+    "JUNNA_TRIPLE_DAMAGE_POWER.title": "超常发挥",
+    "JUNNA_TRIPLE_DAMAGE_POWER.description": "本回合造成的攻击伤害翻三倍。",
+    "JUNNA_TRIPLE_DAMAGE_POWER.smartDescription": "本回合造成的攻击伤害翻三倍。",
+    "JUNNA_U_CARD_206_POWER.title": "相连的星",
+    "JUNNA_U_CARD_206_POWER.description": "每打出3张耗能为0的牌，获得1点能量。",
+    "JUNNA_U_CARD_206_POWER.smartDescription": "每打出[blue]{Threshold}[/blue]张耗能为0的牌，获得[blue]{Energy}[/blue]点能量。（[blue]{Progress}[/blue]/{Threshold}）",
+    "JUNNA_LIGHT_THE_WAY_POWER.title": "以光开路",
+    "JUNNA_LIGHT_THE_WAY_POWER.description": "本回合，你的下一张耗能不低于[blue]2[/blue]的牌耗能变为[blue]0[/blue]。",
+    "JUNNA_LIGHT_THE_WAY_POWER.smartDescription": "本回合，你的下一张耗能不低于[blue]2[/blue]的牌耗能变为[blue]0[/blue]。"
   },
   "ShoujoKagekiJunna/localization/zhs/relics.json": {
     "JUNNA_GREEN_GEM.title": "绿色宝石",
@@ -391,7 +402,7 @@
     "JUNNA_YOUR_KNOWLEDGE_SHINES_FOREVER.flavor": ""
   },
   "data/card-pool.json": {
-    "revision": 6531,
+    "revision": 6564,
     "cards": [
       {
         "id": "JA15",
@@ -681,8 +692,8 @@
         "values": [
           {
             "name": "Damage",
-            "base": 20,
-            "upgraded": 26
+            "base": 16,
+            "upgraded": 20
           },
           {
             "name": "N1",
@@ -695,8 +706,8 @@
             "upgraded": 1
           }
         ],
-        "text": "知识。造成20点伤害。掌舵和天候耗能变为0。",
-        "upgradedText": "知识。造成26点伤害。掌舵和天候耗能变为0。",
+        "text": "知识。造成16点伤害。掌舵和天候耗能变为0。",
+        "upgradedText": "知识。造成20点伤害。掌舵和天候耗能变为0。",
         "arrowFocus": {
           "x": 0.63,
           "y": 0.54
@@ -893,7 +904,7 @@
         "innate": false,
         "upgradedInnate": false,
         "damageCapable": false,
-        "portrait": "JA53.jpg",
+        "portrait": "JA53.webp",
         "values": [
           {
             "name": "Block",
@@ -1439,7 +1450,7 @@
         "id": "JA76",
         "modelId": "JUNNA_JA76",
         "className": "JunnaCardJA76",
-        "name": "横扫",
+        "name": "炽热之星",
         "cost": 2,
         "upgradedCost": 2,
         "costsX": false,
@@ -1456,7 +1467,7 @@
         "innate": false,
         "upgradedInnate": false,
         "damageCapable": true,
-        "portrait": "JA76.jpg",
+        "portrait": "JA76.webp",
         "values": [
           {
             "name": "Damage",
@@ -2344,7 +2355,7 @@
         "id": "JA145",
         "modelId": "JUNNA_JA145",
         "className": "JunnaCardJA145",
-        "name": "瞄准射击",
+        "name": "疾驰",
         "cost": 1,
         "upgradedCost": 1,
         "costsX": false,
@@ -2361,7 +2372,7 @@
         "innate": false,
         "upgradedInnate": false,
         "damageCapable": true,
-        "portrait": "JA145.jpg",
+        "portrait": "JA145.webp",
         "values": [
           {
             "name": "Damage",
@@ -2501,12 +2512,12 @@
         "values": [
           {
             "name": "Damage",
-            "base": 4,
-            "upgraded": 6
+            "base": 3,
+            "upgraded": 4
           }
         ],
-        "text": "知识。每当打出一张知识牌后，随机对敌人造成4点伤害。",
-        "upgradedText": "知识。每当打出一张知识牌后，随机对敌人造成6点伤害。"
+        "text": "知识。每当打出一张知识牌后，随机对敌人造成3点伤害。",
+        "upgradedText": "知识。每当打出一张知识牌后，随机对敌人造成4点伤害。"
       },
       {
         "id": "JK235B",
@@ -2623,7 +2634,7 @@
         "id": "JK272",
         "modelId": "JUNNA_JK272",
         "className": "JunnaCardJK272",
-        "name": "失势",
+        "name": "给英雄以试炼",
         "cost": 1,
         "upgradedCost": 0,
         "costsX": false,
@@ -2640,7 +2651,7 @@
         "innate": false,
         "upgradedInnate": false,
         "damageCapable": false,
-        "portrait": "JK272.jpg",
+        "portrait": "JK272.webp",
         "values": [
           {
             "name": "N0",
@@ -2655,7 +2666,7 @@
         "id": "JK272B",
         "modelId": "JUNNA_JK272B",
         "className": "JunnaCardJK272B",
-        "name": "一无所有",
+        "name": "给圣者以诱惑",
         "cost": 1,
         "upgradedCost": 0,
         "costsX": false,
@@ -2672,7 +2683,7 @@
         "innate": false,
         "upgradedInnate": false,
         "damageCapable": false,
-        "portrait": "JK272B.jpg",
+        "portrait": "JK272B.webp",
         "values": [
           {
             "name": "N0",
@@ -3045,7 +3056,7 @@
         "id": "U_CARD_017",
         "modelId": "JUNNA_U_CARD_017",
         "className": "JunnaCardU_CARD_017",
-        "name": "猛烈",
+        "name": "超越极限",
         "cost": 1,
         "upgradedCost": 1,
         "costsX": false,
@@ -3062,7 +3073,7 @@
         "innate": false,
         "upgradedInnate": false,
         "damageCapable": true,
-        "portrait": "U_CARD_017.png",
+        "portrait": "U_CARD_017.webp",
         "values": [
           {
             "name": "Damage",
@@ -3225,8 +3236,8 @@
         "modelId": "JUNNA_U_CARD_033",
         "className": "JunnaCardU_CARD_033",
         "name": "超常发挥",
-        "cost": 2,
-        "upgradedCost": 2,
+        "cost": 3,
+        "upgradedCost": 3,
         "costsX": false,
         "type": "技能",
         "target": "Self",
@@ -3243,8 +3254,8 @@
         "damageCapable": false,
         "portrait": "U_CARD_033.png",
         "values": [],
-        "text": "本回合造成的攻击伤害翻倍。",
-        "upgradedText": "保留。本回合造成的攻击伤害翻倍。"
+        "text": "本回合造成的攻击伤害翻三倍。",
+        "upgradedText": "保留。本回合造成的攻击伤害翻三倍。"
       },
       {
         "id": "U_CARD_034",
@@ -3398,7 +3409,7 @@
         "id": "U_CARD_063",
         "modelId": "JUNNA_U_CARD_063",
         "className": "JunnaCardU_CARD_063",
-        "name": "轮到你了",
+        "name": "支撑着我",
         "cost": 1,
         "upgradedCost": 1,
         "costsX": false,
@@ -3509,7 +3520,7 @@
         "id": "U_CARD_178",
         "modelId": "JUNNA_U_CARD_178",
         "className": "JunnaCardU_CARD_178",
-        "name": "继续战斗",
+        "name": "一次次跨越",
         "cost": 1,
         "upgradedCost": 1,
         "costsX": false,
@@ -3526,7 +3537,7 @@
         "innate": false,
         "upgradedInnate": false,
         "damageCapable": true,
-        "portrait": "U_CARD_178.jpg",
+        "portrait": "U_CARD_178.webp",
         "values": [
           {
             "name": "Damage",
@@ -3551,7 +3562,7 @@
         "id": "U_CARD_179",
         "modelId": "JUNNA_U_CARD_179",
         "className": "JunnaCardU_CARD_179",
-        "name": "我的话语",
+        "name": "灵魂碰撞",
         "cost": 1,
         "upgradedCost": 1,
         "costsX": false,
@@ -3568,7 +3579,7 @@
         "innate": false,
         "upgradedInnate": false,
         "damageCapable": true,
-        "portrait": "U_CARD_179.jpg",
+        "portrait": "U_CARD_179.webp",
         "values": [
           {
             "name": "Damage",
@@ -3595,7 +3606,7 @@
         "type": "飞矢",
         "target": "AnyEnemy",
         "arrowSubtype": "攻击",
-        "rarity": "罕见",
+        "rarity": "稀有",
         "pool": true,
         "knowledge": false,
         "exhaust": false,
@@ -3745,6 +3756,90 @@
         ],
         "text": "打出3张造成8点伤害的流星。",
         "upgradedText": "打出4张造成8点伤害的流星。"
+      },
+      {
+        "id": "U_CARD_206",
+        "modelId": "JUNNA_U_CARD_206",
+        "className": "JunnaCardU_CARD_206",
+        "name": "相连的星",
+        "cost": 1,
+        "upgradedCost": 0,
+        "costsX": false,
+        "type": "能力",
+        "target": "Self",
+        "arrowSubtype": "技能",
+        "rarity": "罕见",
+        "pool": true,
+        "knowledge": false,
+        "exhaust": false,
+        "upgradedExhaust": false,
+        "retain": false,
+        "upgradedRetain": false,
+        "innate": false,
+        "upgradedInnate": false,
+        "damageCapable": false,
+        "portrait": "U_CARD_206.webp",
+        "values": [
+          {
+            "name": "N0",
+            "base": 3,
+            "upgraded": 3
+          },
+          {
+            "name": "N1",
+            "base": 0,
+            "upgraded": 0
+          },
+          {
+            "name": "N2",
+            "base": 1,
+            "upgraded": 1
+          }
+        ],
+        "text": "每打出3张耗能为0的牌，获得1点能量。",
+        "upgradedText": "每打出3张耗能为0的牌，获得1点能量。"
+      },
+      {
+        "id": "U_CARD_207",
+        "modelId": "JUNNA_U_CARD_207",
+        "className": "JunnaCardU_CARD_207",
+        "name": "以光开路",
+        "cost": 2,
+        "upgradedCost": 2,
+        "costsX": false,
+        "type": "攻击",
+        "target": "AnyEnemy",
+        "arrowSubtype": "攻击",
+        "rarity": "罕见",
+        "pool": true,
+        "knowledge": false,
+        "exhaust": false,
+        "upgradedExhaust": false,
+        "retain": false,
+        "upgradedRetain": false,
+        "innate": false,
+        "upgradedInnate": false,
+        "damageCapable": true,
+        "portrait": "U_CARD_207.webp",
+        "values": [
+          {
+            "name": "Damage",
+            "base": 10,
+            "upgraded": 14
+          },
+          {
+            "name": "N1",
+            "base": 2,
+            "upgraded": 2
+          },
+          {
+            "name": "N2",
+            "base": 0,
+            "upgraded": 0
+          }
+        ],
+        "text": "造成10点伤害。\n本回合你的下一张耗能不低于2的牌耗能变为0。",
+        "upgradedText": "造成14点伤害。\n本回合你的下一张耗能不低于2的牌耗能变为0。"
       }
     ],
     "groups": [
@@ -3901,7 +3996,7 @@
       {
         "uid": "junna-lear-knowledge-20261109_GROUP_JK272",
         "id": "GROUP_JK272",
-        "title": "失势／一无所有",
+        "title": "给英雄以试炼／给圣者以诱惑",
         "mainCardId": "JK272",
         "grantedCardIds": [
           "JK272B"
@@ -3909,9 +4004,9 @@
         "grantedCardCounts": {
           "JK272B": 1
         },
-        "structure": "同一剧目中失去权势与失去庇护的两种处境",
-        "notes": "失势为罕见常规奖励入口。获得时同时获得1张一无所有，共2张实际牌。两张都是1费知识消耗技能，分别施加群体虚弱与群体易伤，各自使用和升级。",
-        "reference": "https://hon-hikidashi.jp/event/42802/\nhttps://www.folger.edu/explore/shakespeares-works/king-lear/read/3/4/",
+        "structure": "舞台戏剧冲突中的对称考验，以试炼压制攻势，以诱惑动摇防线",
+        "notes": "获得「给英雄以试炼」时，同时获得1张「给圣者以诱惑」。两张牌分别施加群体虚弱和群体易伤，基础耗能1，升级后耗能0，均为知识消耗技能。",
+        "reference": "https://www.uta-net.com/song/305507/",
         "draftBatch": "junna-lear-knowledge-20261109"
       },
       {
@@ -3972,7 +4067,6 @@
         "id": "INITIAL_KNOWLEDGE_LIST_B",
         "title": "心得",
         "mainCardId": "B",
-        "mainCardCount": 2,
         "grantedCardIds": [
           "A"
         ],
@@ -4113,7 +4207,7 @@
       {
         "uid": "knowledge-initial-lists-20261110_JK272B",
         "id": "INITIAL_KNOWLEDGE_LIST_JK272B",
-        "title": "一无所有",
+        "title": "给圣者以诱惑",
         "mainCardId": "JK272B",
         "grantedCardIds": [
           "JK272"
@@ -4445,7 +4539,7 @@
     "startingRelics": [
       "JUNNA_GREEN_GEM"
     ],
-    "arrowArtRevision": 6482
+    "arrowArtRevision": 6564
   },
   "data/card-rules.json": {
     "format": 1,
@@ -5436,6 +5530,31 @@
         ],
         "upgradedTips": [
           "Arrow"
+        ]
+      },
+      "U_CARD_206": {
+        "fields": {
+          "Threshold": "N0",
+          "Energy": "N2"
+        },
+        "tips": [
+          "Energy"
+        ],
+        "upgradedTips": [
+          "Energy"
+        ],
+        "power": {
+          "description": "ZeroCostProgress",
+          "amount": "Applications",
+          "single": false
+        }
+      },
+      "U_CARD_207": {
+        "tips": [
+          "Energy"
+        ],
+        "upgradedTips": [
+          "Energy"
         ]
       }
     }
