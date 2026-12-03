@@ -4025,9 +4025,9 @@ window.MOD_CATALOG = {
         }
       ],
       "enabled": true,
-      "commit": "36934da632406dfb8d2770736ea80e8983d0bc21",
-      "upstreamUpdatedAt": "2026-12-01T04:44:44Z",
-      "syncedAt": "2026-12-02T02:59:49+00:00",
+      "commit": "59495899b63edbeb1e078765a00a00fe9bee1bac",
+      "upstreamUpdatedAt": "2026-12-03T01:50:03Z",
+      "syncedAt": "2026-12-03T07:47:03+00:00",
       "adapterVersion": 2,
       "cards": [
         {
@@ -4945,7 +4945,7 @@ window.MOD_CATALOG = {
           "rawDescription": "给予所有敌人{N0:diff()}层[gold]易伤[/gold]和[gold]虚弱[/gold]。",
           "image": "assets/junna/ShoujoKagekiJunna/images/cards/JA58.png",
           "type": "Arrow",
-          "rarity": "Uncommon",
+          "rarity": "Common",
           "cost": 0,
           "upgradedCost": 0,
           "keywords": [],
@@ -5464,7 +5464,7 @@ window.MOD_CATALOG = {
           "knowledgeGroup": [
             {
               "id": "JUNNA_JK82B",
-              "count": 2
+              "count": 1
             },
             {
               "id": "JUNNA_JK82",
@@ -7126,7 +7126,7 @@ window.MOD_CATALOG = {
           "rawDescription": "[gold]知识[/gold]。\n给予所有敌人{N0:diff()}层[gold]虚弱[/gold]。",
           "image": "assets/junna/ShoujoKagekiJunna/images/cards/JK272.webp",
           "type": "Skill",
-          "rarity": "Common",
+          "rarity": "Uncommon",
           "cost": 1,
           "upgradedCost": 0,
           "keywords": [
@@ -7187,7 +7187,7 @@ window.MOD_CATALOG = {
           "rawDescription": "[gold]知识[/gold]。\n给予所有敌人{N0:diff()}层[gold]易伤[/gold]。",
           "image": "assets/junna/ShoujoKagekiJunna/images/cards/JK272B.webp",
           "type": "Skill",
-          "rarity": "Common",
+          "rarity": "Uncommon",
           "cost": 1,
           "upgradedCost": 0,
           "keywords": [
@@ -7601,9 +7601,9 @@ window.MOD_CATALOG = {
           "className": "JunnaCardU_CARD_013",
           "sourcePath": "src/Models/CardCatalog.Generated.cs",
           "name": "牢笼",
-          "description": "作为[gold]飞矢[/gold]目标的敌人对你造成的攻击伤害降低50%，持续1回合。",
-          "upgradedDescription": "作为[gold]飞矢[/gold]目标的敌人对你造成的攻击伤害降低50%，持续1回合。",
-          "rawDescription": "作为[gold]飞矢[/gold]目标的敌人对你造成的攻击伤害降低{N0:diff()}%，持续{N1:diff()}回合。",
+          "description": "在本回合中，作为[gold]飞矢[/gold]目标的敌人对你造成的攻击伤害降低50%。",
+          "upgradedDescription": "在本回合中，作为[gold]飞矢[/gold]目标的敌人对你造成的攻击伤害降低50%。",
+          "rawDescription": "在本回合中，作为[gold]飞矢[/gold]目标的敌人对你造成的攻击伤害降低{N0:diff()}%。",
           "image": "assets/junna/ShoujoKagekiJunna/images/cards/U_CARD_013.jpg",
           "type": "Skill",
           "rarity": "Rare",
@@ -7686,7 +7686,7 @@ window.MOD_CATALOG = {
           "designId": "U_CARD_017",
           "className": "JunnaCardU_CARD_017",
           "sourcePath": "src/Models/CardCatalog.Generated.cs",
-          "name": "超越极限",
+          "name": "超越",
           "description": "造成〔动态值〕点伤害。\n[gold]手牌[/gold]中[gold]知识[/gold]、[gold]飞矢[/gold]、[gold]闪耀[/gold]每有一类，伤害增加6点。",
           "upgradedDescription": "造成〔动态值〕点伤害。\n[gold]手牌[/gold]中[gold]知识[/gold]、[gold]飞矢[/gold]、[gold]闪耀[/gold]每有一类，伤害增加8点。",
           "rawDescription": "造成{CalculatedDamage:diff()}点伤害。\n[gold]手牌[/gold]中[gold]知识[/gold]、[gold]飞矢[/gold]、[gold]闪耀[/gold]每有一类，伤害增加{N1:diff()}点。",
@@ -7913,37 +7913,6 @@ window.MOD_CATALOG = {
           "upgradedTipRefs": []
         },
         {
-          "id": "JUNNA_U_CARD_033",
-          "designId": "U_CARD_033",
-          "className": "JunnaCardU_CARD_033",
-          "sourcePath": "src/Models/CardCatalog.Generated.cs",
-          "name": "超常发挥",
-          "description": "本回合造成的攻击伤害翻三倍。",
-          "upgradedDescription": "本回合造成的攻击伤害翻三倍。",
-          "rawDescription": "本回合造成的攻击伤害翻三倍。",
-          "image": "assets/junna/ShoujoKagekiJunna/images/cards/U_CARD_033.png",
-          "type": "Skill",
-          "rarity": "Rare",
-          "cost": 3,
-          "upgradedCost": 3,
-          "keywords": [],
-          "upgradedKeywords": [
-            "Retain"
-          ],
-          "maxUpgradeLevel": 1,
-          "cardPool": "junna",
-          "visualPool": "junna",
-          "libraryPool": "junna",
-          "inPool": true,
-          "isRegistered": true,
-          "isOption": false,
-          "shine": null,
-          "flavor": "",
-          "unresolved": [],
-          "tipRefs": [],
-          "upgradedTipRefs": []
-        },
-        {
           "id": "JUNNA_U_CARD_034",
           "designId": "U_CARD_034",
           "className": "JunnaCardU_CARD_034",
@@ -7979,57 +7948,6 @@ window.MOD_CATALOG = {
             {
               "kind": "mod",
               "key": "SHOUJOKAGEKIJUNNA-ARROW"
-            }
-          ]
-        },
-        {
-          "id": "JUNNA_U_CARD_036",
-          "designId": "U_CARD_036",
-          "className": "JunnaCardU_CARD_036",
-          "sourcePath": "src/Models/CardCatalog.Generated.cs",
-          "name": "拔去獠牙",
-          "description": "给予9层[gold]易伤[/gold]。\n给予9层[gold]虚弱[/gold]。",
-          "upgradedDescription": "给予9层[gold]易伤[/gold]。\n给予9层[gold]虚弱[/gold]。",
-          "rawDescription": "给予{N0:diff()}层[gold]易伤[/gold]。\n给予{N1:diff()}层[gold]虚弱[/gold]。",
-          "image": "assets/junna/ShoujoKagekiJunna/images/cards/U_CARD_036.jpg",
-          "type": "Skill",
-          "rarity": "Uncommon",
-          "cost": 3,
-          "upgradedCost": 2,
-          "keywords": [
-            "Exhaust"
-          ],
-          "upgradedKeywords": [
-            "Exhaust"
-          ],
-          "maxUpgradeLevel": 1,
-          "cardPool": "junna",
-          "visualPool": "junna",
-          "libraryPool": "junna",
-          "inPool": true,
-          "isRegistered": true,
-          "isOption": false,
-          "shine": null,
-          "flavor": "",
-          "unresolved": [],
-          "tipRefs": [
-            {
-              "kind": "power",
-              "key": "WEAK_POWER"
-            },
-            {
-              "kind": "power",
-              "key": "VULNERABLE_POWER"
-            }
-          ],
-          "upgradedTipRefs": [
-            {
-              "kind": "power",
-              "key": "WEAK_POWER"
-            },
-            {
-              "kind": "power",
-              "key": "VULNERABLE_POWER"
             }
           ]
         },
@@ -8523,10 +8441,10 @@ window.MOD_CATALOG = {
           "designId": "U_CARD_206",
           "className": "JunnaCardU_CARD_206",
           "sourcePath": "src/Models/CardCatalog.Generated.cs",
-          "name": "相连的星",
-          "description": "每打出3张耗能为0的牌，获得[energy]。",
-          "upgradedDescription": "每打出3张耗能为0的牌，获得[energy]。",
-          "rawDescription": "每打出{N0:diff()}张耗能为{N1:diff()}的牌，获得{energyPrefix:energyIcons(1)}。",
+          "name": "唯有星辰知晓",
+          "description": "每打出3张[gold]知识[/gold]牌，获得[energy]。",
+          "upgradedDescription": "每打出3张[gold]知识[/gold]牌，获得[energy]。",
+          "rawDescription": "每打出{N0:diff()}张[gold]知识[/gold]牌，获得{energyPrefix:energyIcons(1)}。",
           "image": "assets/junna/ShoujoKagekiJunna/images/cards/U_CARD_206.webp",
           "type": "Power",
           "rarity": "Uncommon",
@@ -8546,11 +8464,19 @@ window.MOD_CATALOG = {
           "unresolved": [],
           "tipRefs": [
             {
+              "kind": "mod",
+              "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
+            },
+            {
               "kind": "static",
               "key": "ENERGY"
             }
           ],
           "upgradedTipRefs": [
+            {
+              "kind": "mod",
+              "key": "SHOUJOKAGEKIJUNNA-KNOWLEDGE"
+            },
             {
               "kind": "static",
               "key": "ENERGY"
@@ -8563,9 +8489,9 @@ window.MOD_CATALOG = {
           "className": "JunnaCardU_CARD_207",
           "sourcePath": "src/Models/CardCatalog.Generated.cs",
           "name": "以光开路",
-          "description": "造成10点伤害。\n本回合你的下一张耗能不低于2的牌耗能变为0。",
-          "upgradedDescription": "造成14点伤害。\n本回合你的下一张耗能不低于2的牌耗能变为0。",
-          "rawDescription": "造成{Damage:diff()}点伤害。\n本回合你的下一张耗能不低于{N1:diff()}的牌耗能变为{N2:diff()}。",
+          "description": "造成10点伤害。\n本回合你下一张耗能不低于2的牌耗能变为0。",
+          "upgradedDescription": "造成14点伤害。\n本回合你下一张耗能不低于2的牌耗能变为0。",
+          "rawDescription": "造成{Damage:diff()}点伤害。\n本回合你下一张耗能不低于{N1:diff()}的牌耗能变为{N2:diff()}。",
           "image": "assets/junna/ShoujoKagekiJunna/images/cards/U_CARD_207.webp",
           "type": "Attack",
           "rarity": "Uncommon",
@@ -8595,6 +8521,498 @@ window.MOD_CATALOG = {
               "key": "ENERGY"
             }
           ]
+        },
+        {
+          "id": "JUNNA_U_CARD_208",
+          "designId": "U_CARD_208",
+          "className": "JunnaCardU_CARD_208",
+          "sourcePath": "src/Models/CardCatalog.Generated.cs",
+          "name": "狩猎",
+          "description": "造成7点伤害。\n每当目标被[gold]飞矢[/gold]锁定时，给予其1层[gold]易伤[/gold]和[gold]虚弱[/gold]。",
+          "upgradedDescription": "造成10点伤害。\n每当目标被[gold]飞矢[/gold]锁定时，给予其1层[gold]易伤[/gold]和[gold]虚弱[/gold]。",
+          "rawDescription": "造成{Damage:diff()}点伤害。\n每当目标被[gold]飞矢[/gold]锁定时，给予其{N1:diff()}层[gold]易伤[/gold]和[gold]虚弱[/gold]。",
+          "image": "assets/junna/ShoujoKagekiJunna/images/cards/U_CARD_208.webp",
+          "type": "Attack",
+          "rarity": "Uncommon",
+          "cost": 1,
+          "upgradedCost": 1,
+          "keywords": [
+            "Exhaust"
+          ],
+          "upgradedKeywords": [
+            "Exhaust"
+          ],
+          "maxUpgradeLevel": 1,
+          "cardPool": "junna",
+          "visualPool": "junna",
+          "libraryPool": "junna",
+          "inPool": true,
+          "isRegistered": true,
+          "isOption": false,
+          "shine": null,
+          "flavor": "",
+          "unresolved": [],
+          "tipRefs": [
+            {
+              "kind": "mod",
+              "key": "SHOUJOKAGEKIJUNNA-ARROW"
+            },
+            {
+              "kind": "power",
+              "key": "WEAK_POWER"
+            },
+            {
+              "kind": "power",
+              "key": "VULNERABLE_POWER"
+            }
+          ],
+          "upgradedTipRefs": [
+            {
+              "kind": "mod",
+              "key": "SHOUJOKAGEKIJUNNA-ARROW"
+            },
+            {
+              "kind": "power",
+              "key": "WEAK_POWER"
+            },
+            {
+              "kind": "power",
+              "key": "VULNERABLE_POWER"
+            }
+          ]
+        },
+        {
+          "id": "JUNNA_U_CARD_210",
+          "designId": "U_CARD_210",
+          "className": "JunnaCardU_CARD_210",
+          "sourcePath": "src/Models/CardCatalog.Generated.cs",
+          "name": "创造自我",
+          "description": "获得6点[gold]格挡[/gold]。\n〔动态值〕",
+          "upgradedDescription": "获得9点[gold]格挡[/gold]。\n〔动态值〕",
+          "rawDescription": "获得{Block:diff()}点[gold]格挡[/gold]。\n{InBattle:[color=#9e9e9e]获得此牌时，随机移除牌组中的一张防御。[/color]|获得此牌时，随机移除牌组中的一张[gold]防御[/gold]。}",
+          "image": "assets/junna/ShoujoKagekiJunna/images/cards/U_CARD_210.webp",
+          "type": "Skill",
+          "rarity": "Uncommon",
+          "cost": 1,
+          "upgradedCost": 1,
+          "keywords": [],
+          "upgradedKeywords": [],
+          "maxUpgradeLevel": 1,
+          "cardPool": "junna",
+          "visualPool": "junna",
+          "libraryPool": "junna",
+          "inPool": true,
+          "isRegistered": true,
+          "isOption": false,
+          "shine": 9,
+          "flavor": "",
+          "unresolved": [
+            "InBattle"
+          ],
+          "tipRefs": [
+            {
+              "kind": "card",
+              "id": "JUNNA_DEFEND",
+              "upgraded": false
+            },
+            {
+              "kind": "static",
+              "key": "BLOCK"
+            },
+            {
+              "kind": "mod",
+              "key": "SHOUJO_CORE_SHINE"
+            }
+          ],
+          "upgradedTipRefs": [
+            {
+              "kind": "card",
+              "id": "JUNNA_DEFEND",
+              "upgraded": false
+            },
+            {
+              "kind": "static",
+              "key": "BLOCK"
+            },
+            {
+              "kind": "mod",
+              "key": "SHOUJO_CORE_SHINE"
+            }
+          ]
+        },
+        {
+          "id": "JUNNA_U_CARD_214",
+          "designId": "U_CARD_214",
+          "className": "JunnaCardU_CARD_214",
+          "sourcePath": "src/Models/CardCatalog.Generated.cs",
+          "name": "一起出发吧",
+          "description": "向牌组中添加2张[gold]朋友！[/gold]",
+          "upgradedDescription": "向牌组中添加4张[gold]朋友！[/gold]",
+          "rawDescription": "向牌组中添加{N0:diff()}张[gold]朋友！[/gold]",
+          "image": "assets/junna/ShoujoKagekiJunna/images/cards/U_CARD_214.webp",
+          "type": "Skill",
+          "rarity": "Common",
+          "cost": 1,
+          "upgradedCost": 1,
+          "keywords": [],
+          "upgradedKeywords": [],
+          "maxUpgradeLevel": 1,
+          "cardPool": "junna",
+          "visualPool": "junna",
+          "libraryPool": "junna",
+          "inPool": true,
+          "isRegistered": true,
+          "isOption": false,
+          "shine": 1,
+          "flavor": "",
+          "unresolved": [],
+          "tipRefs": [
+            {
+              "kind": "card",
+              "id": "JUNNA_U_CARD_008B",
+              "upgraded": false
+            },
+            {
+              "kind": "mod",
+              "key": "SHOUJO_CORE_SHINE"
+            }
+          ],
+          "upgradedTipRefs": [
+            {
+              "kind": "card",
+              "id": "JUNNA_U_CARD_008B",
+              "upgraded": false
+            },
+            {
+              "kind": "mod",
+              "key": "SHOUJO_CORE_SHINE"
+            }
+          ]
+        },
+        {
+          "id": "JUNNA_U_CARD_225",
+          "designId": "U_CARD_225",
+          "className": "JunnaCardU_CARD_225",
+          "sourcePath": "src/Models/CardCatalog.Generated.cs",
+          "name": "等候出场",
+          "description": "选择另一名玩家，将其[gold]抽牌堆[/gold]的2张牌作为3回合[gold]飞矢[/gold]打出。",
+          "upgradedDescription": "选择另一名玩家，将其[gold]抽牌堆[/gold]的3张牌作为3回合[gold]飞矢[/gold]打出。",
+          "rawDescription": "选择另一名玩家，将其[gold]抽牌堆[/gold]的{N0:diff()}张牌作为{N1:diff()}回合[gold]飞矢[/gold]打出。",
+          "image": "assets/junna/ShoujoKagekiJunna/images/cards/U_CARD_225.webp",
+          "type": "Skill",
+          "rarity": "Uncommon",
+          "cost": 1,
+          "upgradedCost": 1,
+          "keywords": [],
+          "upgradedKeywords": [],
+          "maxUpgradeLevel": 1,
+          "cardPool": "junna",
+          "visualPool": "junna",
+          "libraryPool": "junna",
+          "inPool": true,
+          "isRegistered": true,
+          "isOption": false,
+          "shine": null,
+          "flavor": "",
+          "unresolved": [],
+          "tipRefs": [
+            {
+              "kind": "mod",
+              "key": "SHOUJOKAGEKIJUNNA-ARROW"
+            }
+          ],
+          "upgradedTipRefs": [
+            {
+              "kind": "mod",
+              "key": "SHOUJOKAGEKIJUNNA-ARROW"
+            }
+          ]
+        },
+        {
+          "id": "JUNNA_U_CARD_226",
+          "designId": "U_CARD_226",
+          "className": "JunnaCardU_CARD_226",
+          "sourcePath": "src/Models/CardCatalog.Generated.cs",
+          "name": "珍贵的回忆",
+          "description": "战斗结束时，向所有玩家的牌组中各添加1张[gold]朋友！[/gold]",
+          "upgradedDescription": "战斗结束时，向所有玩家的牌组中各添加1张[gold]朋友！[/gold]",
+          "rawDescription": "战斗结束时，向所有玩家的牌组中各添加{N0:diff()}张[gold]朋友！[/gold]",
+          "image": "assets/junna/ShoujoKagekiJunna/images/cards/U_CARD_226.webp",
+          "type": "Power",
+          "rarity": "Uncommon",
+          "cost": 2,
+          "upgradedCost": 1,
+          "keywords": [],
+          "upgradedKeywords": [],
+          "maxUpgradeLevel": 1,
+          "cardPool": "junna",
+          "visualPool": "junna",
+          "libraryPool": "junna",
+          "inPool": true,
+          "isRegistered": true,
+          "isOption": false,
+          "shine": null,
+          "flavor": "",
+          "unresolved": [],
+          "tipRefs": [
+            {
+              "kind": "card",
+              "id": "JUNNA_U_CARD_008B",
+              "upgraded": false
+            }
+          ],
+          "upgradedTipRefs": [
+            {
+              "kind": "card",
+              "id": "JUNNA_U_CARD_008B",
+              "upgraded": false
+            }
+          ]
+        },
+        {
+          "id": "JUNNA_U_CARD_227",
+          "designId": "U_CARD_227",
+          "className": "JunnaCardU_CARD_227",
+          "sourcePath": "src/Models/CardCatalog.Generated.cs",
+          "name": "协防",
+          "description": "获得12点[gold]格挡[/gold]。\n以随机玩家为目标重新打出此牌。",
+          "upgradedDescription": "获得16点[gold]格挡[/gold]。\n以随机玩家为目标重新打出此牌。",
+          "rawDescription": "获得{Block:diff()}点[gold]格挡[/gold]。\n以随机玩家为目标重新打出此牌。",
+          "image": "assets/junna/ShoujoKagekiJunna/images/cards/U_CARD_227.webp",
+          "type": "Arrow",
+          "rarity": "Uncommon",
+          "cost": 2,
+          "upgradedCost": 2,
+          "keywords": [],
+          "upgradedKeywords": [],
+          "maxUpgradeLevel": 1,
+          "cardPool": "junna",
+          "visualPool": "junna",
+          "libraryPool": "junna",
+          "inPool": true,
+          "isRegistered": true,
+          "isOption": false,
+          "shine": null,
+          "flavor": "",
+          "unresolved": [],
+          "tipRefs": [
+            {
+              "kind": "mod",
+              "key": "SHOUJOKAGEKIJUNNA-ARROW"
+            },
+            {
+              "kind": "static",
+              "key": "BLOCK"
+            }
+          ],
+          "upgradedTipRefs": [
+            {
+              "kind": "mod",
+              "key": "SHOUJOKAGEKIJUNNA-ARROW"
+            },
+            {
+              "kind": "static",
+              "key": "BLOCK"
+            }
+          ],
+          "arrowTurns": 1,
+          "upgradedArrowTurns": 1
+        },
+        {
+          "id": "JUNNA_U_CARD_228",
+          "designId": "U_CARD_228",
+          "className": "JunnaCardU_CARD_228",
+          "sourcePath": "src/Models/CardCatalog.Generated.cs",
+          "name": "汇聚众人之力",
+          "description": "造成等同于所有玩家牌组中卡牌数量总和的伤害。",
+          "upgradedDescription": "造成等同于所有玩家牌组中卡牌数量总和+10的伤害。",
+          "rawDescription": "造成等同于所有玩家牌组中卡牌数量总和{IfUpgraded:show:+10|}的伤害。{InCombat:\n（造成{CalculatedDamage:diff()}点伤害）|}",
+          "image": "assets/junna/ShoujoKagekiJunna/images/cards/U_CARD_228.webp",
+          "type": "Attack",
+          "rarity": "Rare",
+          "cost": 2,
+          "upgradedCost": 2,
+          "keywords": [],
+          "upgradedKeywords": [],
+          "maxUpgradeLevel": 1,
+          "cardPool": "junna",
+          "visualPool": "junna",
+          "libraryPool": "junna",
+          "inPool": true,
+          "isRegistered": true,
+          "isOption": false,
+          "shine": null,
+          "flavor": "",
+          "unresolved": [],
+          "tipRefs": [],
+          "upgradedTipRefs": []
+        },
+        {
+          "id": "JUNNA_U_CARD_229",
+          "designId": "U_CARD_229",
+          "className": "JunnaCardU_CARD_229",
+          "sourcePath": "src/Models/CardCatalog.Generated.cs",
+          "name": "一起分享吧",
+          "description": "每当你打出一张耗能大于等于[energy][energy]的牌后，所有玩家抽1张牌。",
+          "upgradedDescription": "每当你打出一张耗能大于等于[energy][energy]的牌后，所有玩家抽1张牌。",
+          "rawDescription": "每当你打出一张耗能大于等于{energyPrefix:energyIcons(2)}的牌后，所有玩家抽{N1:diff()}张牌。",
+          "image": "assets/junna/ShoujoKagekiJunna/images/cards/U_CARD_229.webp",
+          "type": "Power",
+          "rarity": "Rare",
+          "cost": 3,
+          "upgradedCost": 2,
+          "keywords": [],
+          "upgradedKeywords": [],
+          "maxUpgradeLevel": 1,
+          "cardPool": "junna",
+          "visualPool": "junna",
+          "libraryPool": "junna",
+          "inPool": true,
+          "isRegistered": true,
+          "isOption": false,
+          "shine": null,
+          "flavor": "",
+          "unresolved": [],
+          "tipRefs": [
+            {
+              "kind": "static",
+              "key": "ENERGY"
+            }
+          ],
+          "upgradedTipRefs": [
+            {
+              "kind": "static",
+              "key": "ENERGY"
+            }
+          ]
+        },
+        {
+          "id": "JUNNA_U_CARD_230",
+          "designId": "U_CARD_230",
+          "className": "JunnaCardU_CARD_230",
+          "sourcePath": "src/Models/CardCatalog.Generated.cs",
+          "name": "斩断形态",
+          "description": "3回合内，攻击造成双倍伤害。",
+          "upgradedDescription": "4回合内，攻击造成双倍伤害。",
+          "rawDescription": "{N0:diff()}回合内，攻击造成双倍伤害。",
+          "image": "assets/junna/ShoujoKagekiJunna/images/cards/U_CARD_230.webp",
+          "type": "Power",
+          "rarity": "Rare",
+          "cost": 3,
+          "upgradedCost": 3,
+          "keywords": [],
+          "upgradedKeywords": [],
+          "maxUpgradeLevel": 1,
+          "cardPool": "junna",
+          "visualPool": "junna",
+          "libraryPool": "junna",
+          "inPool": true,
+          "isRegistered": true,
+          "isOption": false,
+          "shine": null,
+          "flavor": "",
+          "unresolved": [],
+          "tipRefs": [],
+          "upgradedTipRefs": []
+        },
+        {
+          "id": "JUNNA_U_CARD_237",
+          "designId": "U_CARD_237",
+          "className": "JunnaCardU_CARD_237",
+          "sourcePath": "src/Models/CardCatalog.Generated.cs",
+          "name": "日复一日",
+          "description": "牌组中的卡牌数量达到25张时，获得5点最大生命值。",
+          "upgradedDescription": "牌组中的卡牌数量达到25张时，获得5点最大生命值。",
+          "rawDescription": "牌组中的卡牌数量达到{N0:diff()}张时，获得{N1:diff()}点最大生命值。",
+          "image": "assets/junna/ShoujoKagekiJunna/images/cards/U_CARD_237.png",
+          "type": "Quest",
+          "rarity": "Quest",
+          "cost": -1,
+          "upgradedCost": -1,
+          "keywords": [],
+          "upgradedKeywords": [],
+          "maxUpgradeLevel": 1,
+          "cardPool": "junna",
+          "visualPool": "junna",
+          "libraryPool": "misc",
+          "inPool": false,
+          "isRegistered": true,
+          "isOption": false,
+          "shine": null,
+          "flavor": "",
+          "unresolved": [],
+          "tipRefs": [],
+          "upgradedTipRefs": []
+        },
+        {
+          "id": "JUNNA_U_CARD_238",
+          "designId": "U_CARD_238",
+          "className": "JunnaCardU_CARD_238",
+          "sourcePath": "src/Models/CardCatalog.Generated.cs",
+          "name": "一起创造吧",
+          "description": "牌组中添加或移除累计3张牌后，向牌组中加入5张[gold]朋友！[/gold]",
+          "upgradedDescription": "牌组中添加或移除累计5张牌后，向牌组中加入5张[gold]朋友！[/gold]",
+          "rawDescription": "牌组中添加或移除累计{N0:diff()}张牌后，向牌组中加入{N1:diff()}张[gold]朋友！[/gold]",
+          "image": "assets/junna/ShoujoKagekiJunna/images/cards/U_CARD_238.png",
+          "type": "Quest",
+          "rarity": "Quest",
+          "cost": -1,
+          "upgradedCost": -1,
+          "keywords": [],
+          "upgradedKeywords": [],
+          "maxUpgradeLevel": 1,
+          "cardPool": "junna",
+          "visualPool": "junna",
+          "libraryPool": "misc",
+          "inPool": false,
+          "isRegistered": true,
+          "isOption": false,
+          "shine": null,
+          "flavor": "",
+          "unresolved": [],
+          "tipRefs": [
+            {
+              "kind": "card",
+              "id": "JUNNA_U_CARD_008B",
+              "upgraded": false
+            }
+          ],
+          "upgradedTipRefs": [
+            {
+              "kind": "card",
+              "id": "JUNNA_U_CARD_008B",
+              "upgraded": false
+            }
+          ]
+        },
+        {
+          "id": "JUNNA_U_CARD_239",
+          "designId": "U_CARD_239",
+          "className": "JunnaCardU_CARD_239",
+          "sourcePath": "src/Models/CardCatalog.Generated.cs",
+          "name": "驶向下一站",
+          "description": "进入6个房间后，变化为随机金卡。",
+          "upgradedDescription": "进入6个房间后，变化为随机金卡。",
+          "rawDescription": "进入{N0:diff()}个房间后，变化为随机金卡。",
+          "image": "assets/junna/ShoujoKagekiJunna/images/cards/U_CARD_239.webp",
+          "type": "Quest",
+          "rarity": "Quest",
+          "cost": -1,
+          "upgradedCost": -1,
+          "keywords": [],
+          "upgradedKeywords": [],
+          "maxUpgradeLevel": 1,
+          "cardPool": "junna",
+          "visualPool": "junna",
+          "libraryPool": "misc",
+          "inPool": false,
+          "isRegistered": true,
+          "isOption": false,
+          "shine": null,
+          "flavor": "",
+          "unresolved": [],
+          "tipRefs": [],
+          "upgradedTipRefs": []
         }
       ],
       "relics": [
@@ -8815,12 +9233,24 @@ window.MOD_CATALOG = {
         "JUNNA_TRIPLE_DAMAGE_POWER.title": "超常发挥",
         "JUNNA_TRIPLE_DAMAGE_POWER.description": "本回合造成的攻击伤害翻三倍。",
         "JUNNA_TRIPLE_DAMAGE_POWER.smartDescription": "本回合造成的攻击伤害翻三倍。",
-        "JUNNA_U_CARD_206_POWER.title": "相连的星",
-        "JUNNA_U_CARD_206_POWER.description": "每打出3张耗能为0的牌，获得1点能量。",
-        "JUNNA_U_CARD_206_POWER.smartDescription": "每打出[blue]{Threshold}[/blue]张耗能为0的牌，获得[blue]{Energy}[/blue]点能量。（[blue]{Progress}[/blue]/{Threshold}）",
+        "JUNNA_U_CARD_206_POWER.title": "唯有星辰知晓",
+        "JUNNA_U_CARD_206_POWER.description": "每打出3张知识牌，获得1点能量。",
+        "JUNNA_U_CARD_206_POWER.smartDescription": "每打出[blue]{Threshold}[/blue]张[gold]知识[/gold]牌，获得[blue]{Energy}[/blue]点能量。（[blue]{Progress}[/blue]/{Threshold}）",
         "JUNNA_LIGHT_THE_WAY_POWER.title": "以光开路",
         "JUNNA_LIGHT_THE_WAY_POWER.description": "本回合，你的下一张耗能不低于[blue]2[/blue]的牌耗能变为[blue]0[/blue]。",
-        "JUNNA_LIGHT_THE_WAY_POWER.smartDescription": "本回合，你的下一张耗能不低于[blue]2[/blue]的牌耗能变为[blue]0[/blue]。"
+        "JUNNA_LIGHT_THE_WAY_POWER.smartDescription": "本回合，你的下一张耗能不低于[blue]2[/blue]的牌耗能变为[blue]0[/blue]。",
+        "JUNNA_HUNTING_REVUE_POWER.title": "狩猎",
+        "JUNNA_HUNTING_REVUE_POWER.description": "此敌人被施加者的单体飞矢锁定时，每层各受到1层易伤和虚弱。",
+        "JUNNA_HUNTING_REVUE_POWER.smartDescription": "此敌人被施加者的单体飞矢锁定时，每层各受到1层易伤和虚弱。",
+        "JUNNA_PRECIOUS_MEMORIES_POWER.title": "珍贵的回忆",
+        "JUNNA_PRECIOUS_MEMORIES_POWER.description": "战斗胜利时，向所有玩家的牌组中各添加{Amount}张[gold]朋友！[/gold]",
+        "JUNNA_PRECIOUS_MEMORIES_POWER.smartDescription": "战斗胜利时，向所有玩家的牌组中各添加{Amount}张[gold]朋友！[/gold]",
+        "JUNNA_SHARE_TOGETHER_POWER.title": "一起分享吧",
+        "JUNNA_SHARE_TOGETHER_POWER.description": "每当你打出一张至少2费的牌后，所有玩家各抽{Amount}张牌。",
+        "JUNNA_SHARE_TOGETHER_POWER.smartDescription": "每当你打出一张至少2费的牌后，所有玩家各抽{Amount}张牌。",
+        "JUNNA_SEVER_ATTACK_POWER.title": "斩断形态",
+        "JUNNA_SEVER_ATTACK_POWER.description": "{Amount}回合内，造成攻击伤害翻倍。",
+        "JUNNA_SEVER_ATTACK_POWER.smartDescription": "{Amount}回合内，造成攻击伤害翻倍。"
       },
       "rendering": {
         "frameHsv": [

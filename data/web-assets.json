@@ -517,6 +517,13 @@
     "sourceBytes": 193070,
     "sourceSha256": "16308d75a647aaa9dddbf60a80f35f7b7a0eb4b885efdb614d5086bfee7cfe56"
   },
+  "assets/game-ui/junna-arrow-junna_u_card_227.png": {
+    "bytes": 799210,
+    "path": "assets/web/game-ui/junna-arrow-junna_u_card_227.png.webp",
+    "sha256": "d872b619fa0646002328b9373db484e9e3ceb9d3a361165f7d565dc9aaa28225",
+    "sourceBytes": 1217361,
+    "sourceSha256": "3e9624fbc3f72700017b788481cf25c8a61325dcb71bfb1dbe1cc50ed7701791"
+  },
   "assets/game-ui/junna-arrow-rare.png": {
     "bytes": 283608,
     "path": "assets/web/game-ui/junna-arrow-rare.png.webp",
@@ -2792,6 +2799,20 @@
     "sourceBytes": 36250,
     "sourceSha256": "fc302629a680c8085f9e92995f01c7c16fa9239629a485d087ee4f6cf2c2765b"
   },
+  "assets/junna/ShoujoKagekiJunna/images/cards/U_CARD_237.png": {
+    "bytes": 211776,
+    "path": "assets/web/junna/ShoujoKagekiJunna/images/cards/U_CARD_237.png.webp",
+    "sha256": "81331c0c6f1357b5f86bd76c9649e67ca308752b06d8327d0023ea0970f5bb3b",
+    "sourceBytes": 314865,
+    "sourceSha256": "f3915c21cd7e04fd04d5bef41658e2c1b77142669a0af4a9b9575a845b31eff5"
+  },
+  "assets/junna/ShoujoKagekiJunna/images/cards/U_CARD_238.png": {
+    "bytes": 244268,
+    "path": "assets/web/junna/ShoujoKagekiJunna/images/cards/U_CARD_238.png.webp",
+    "sha256": "2728f4e067c2ce0ff3941a1229fee8d30cc3b342236980db9b9843bda3e8dfc2",
+    "sourceBytes": 347764,
+    "sourceSha256": "c40d181e5a6600c50b46be5f40e52879b6746a2a2e3636e9ceeab962edd2407b"
+  },
   "assets/junna/ShoujoKagekiJunna/images/character_select/motion_poster.png": {
     "bytes": 1346400,
     "path": "assets/web/junna/ShoujoKagekiJunna/images/character_select/motion_poster.png.webp",
@@ -2854,6 +2875,13 @@
     "sha256": "1eb44ebab35dc5b4c3e46a1821e096938209e82ce1e787ad6b67b85edb73c322",
     "sourceBytes": 80484,
     "sourceSha256": "10145026492b10811d82dc83b517f8b15c997724a301942951de789c7d518a29"
+  },
+  "assets/junna/ShoujoKagekiJunna/images/events/audition_notice.png": {
+    "bytes": 3567502,
+    "path": "assets/web/junna/ShoujoKagekiJunna/images/events/audition_notice.png.webp",
+    "sha256": "c1ba3d93a5cd2857da325d53718f21318c5b4ac89e8e429b1e8880e89b6446fa",
+    "sourceBytes": 5002032,
+    "sourceSha256": "b42e80587a21f2a865cb55d43a9fc66f40120a857e6c4ae1b68ec7eecd5f543d"
   },
   "assets/junna/ShoujoKagekiJunna/images/events/knowledge_possibility.png": {
     "bytes": 3146744,
