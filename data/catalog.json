@@ -4024,9 +4024,9 @@
         }
       ],
       "enabled": true,
-      "commit": "59495899b63edbeb1e078765a00a00fe9bee1bac",
-      "upstreamUpdatedAt": "2026-12-03T01:50:03Z",
-      "syncedAt": "2026-12-03T07:47:03+00:00",
+      "commit": "22765f7ef6a3f86e6c860cf4d4106b4c76f54bde",
+      "upstreamUpdatedAt": "2026-12-03T07:47:43Z",
+      "syncedAt": "2026-12-04T08:02:03+00:00",
       "adapterVersion": 2,
       "cards": [
         {
