@@ -2813,6 +2813,41 @@
     "sourceBytes": 347764,
     "sourceSha256": "c40d181e5a6600c50b46be5f40e52879b6746a2a2e3636e9ceeab962edd2407b"
   },
+  "assets/junna/ShoujoKagekiJunna/images/cards/U_CARD_240.jpg": {
+    "bytes": 218288,
+    "path": "assets/web/junna/ShoujoKagekiJunna/images/cards/U_CARD_240.jpg.webp",
+    "sha256": "d472b7d3941440014fb74e49f418e91a935c4e909f790a0a60d0885b715af116",
+    "sourceBytes": 82166,
+    "sourceSha256": "ac17c6c940081743ba26d667bc6c5062ebb65d692e1af66871c39e59eeb74297"
+  },
+  "assets/junna/ShoujoKagekiJunna/images/cards/U_CARD_241.jpg": {
+    "bytes": 458038,
+    "path": "assets/web/junna/ShoujoKagekiJunna/images/cards/U_CARD_241.jpg.webp",
+    "sha256": "39483938bd6d6f667e607aea9cdf8b13d6e4a983426fc12bd7d708a07850a30f",
+    "sourceBytes": 158244,
+    "sourceSha256": "c0a03354d648aac77d5b9dbd673a0351f3d3fdc5b1631bb825a80e79f0bac6e3"
+  },
+  "assets/junna/ShoujoKagekiJunna/images/cards/U_CARD_241B.jpg": {
+    "bytes": 84616,
+    "path": "assets/web/junna/ShoujoKagekiJunna/images/cards/U_CARD_241B.jpg.webp",
+    "sha256": "ced5e7961a21bf74762e8cca90b8b09fe271ca227ccd4cfde32e9982c8a5672f",
+    "sourceBytes": 32791,
+    "sourceSha256": "22f308d438095a1ff2d0bc62a8db7797bee0dfac0f0e6ba322c98debf21c78b0"
+  },
+  "assets/junna/ShoujoKagekiJunna/images/cards/U_CARD_260.jpg": {
+    "bytes": 124054,
+    "path": "assets/web/junna/ShoujoKagekiJunna/images/cards/U_CARD_260.jpg.webp",
+    "sha256": "8533fd0b8fc354de8674326ab4c3eaae9e3a26ba1ad79edcad6b6ed514976756",
+    "sourceBytes": 42889,
+    "sourceSha256": "e08ea518e168c144922ea4b548ae09041afcefbc1dbbe3b590f88f266df1e599"
+  },
+  "assets/junna/ShoujoKagekiJunna/images/cards/U_CARD_279.jpg": {
+    "bytes": 30396,
+    "path": "assets/web/junna/ShoujoKagekiJunna/images/cards/U_CARD_279.jpg.webp",
+    "sha256": "1013b5e8c04dfd2120f5e4f2422019177fe0ba1a078f3dda109d0d893f263b14",
+    "sourceBytes": 12697,
+    "sourceSha256": "65d34ffa4cdeaf67505318f58ed070ea1b1b1f0dd2589b0e34a9b6b25a8d6a97"
+  },
   "assets/junna/ShoujoKagekiJunna/images/character_select/motion_poster.png": {
     "bytes": 1346400,
     "path": "assets/web/junna/ShoujoKagekiJunna/images/character_select/motion_poster.png.webp",
